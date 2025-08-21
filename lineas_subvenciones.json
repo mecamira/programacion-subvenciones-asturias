@@ -1,0 +1,2224 @@
+[
+  {
+    "codigo_unico": "CC01.521A",
+    "nombre": "Concesión de subvenciones a Entidades Locales para impulso de Servicios de Dinamización Tecnológica Local",
+    "objetivo_resumido": "Promover la innovación y transformación digital en los concejos asturianos, facilitando el acceso de la ciudadanía a las tecnologías de la información y la comunicación.",
+    "beneficiarios": "Concejos con población inferior a 20.000 habitantes y mancomunidades de concejos con la misma característica de población.",
+    "dotacion_economica": {
+      "2024": "1.800.000 €",
+      "2025": "1.800.000 €",
+      "2026": "1.900.000 €",
+      "2027": "1.900.000 €"
+    },
+    "requisitos_resumen": "Disponer de un Servicio de Dinamización Tecnológica Local con espacio físico, ordenadores y conexión a internet, y contar con un responsable técnico cualificado.",
+    "_extracted_codigo_unico": "CC01.521A"
+  },
+  {
+    "codigo_unico": "CC02.521A",
+    "nombre": "Concesión de subvenciones a Entidades Locales para mejora de instalaciones eléctricas que afecten a centros reemisores de TDT",
+    "objetivo_resumido": "Renovar las instalaciones eléctricas que prestan servicio a los centros reemisores de TDT operados por el Principado de Asturias para mejorar las telecomunicaciones.",
+    "beneficiarios": "Entidades locales.",
+    "dotacion_economica": {
+      "2024": "99.500 €",
+      "2025": "50.000 €",
+      "2026": "200.000 €",
+      "2027": "200.000 €"
+    },
+    "requisitos_resumen": "Disponer de un centro de difusión de TDT explotado por el Principado de Asturias en su término municipal o que su suministro eléctrico se realice desde dicho término.",
+    "_extracted_codigo_unico": "CC02.521A"
+  },
+  {
+    "codigo_unico": "CC01.541A",
+    "nombre": "Concesión de subvenciones para apoyar la iniciativa empresarial en actuaciones de promoción y fomento de la I+D+i",
+    "objetivo_resumido": "Impulsar actuaciones de difusión y divulgación de la I+D+i e incrementar la participación del sector empresarial asturiano en la promoción de la cultura científica, tecnológica y de la innovación.",
+    "beneficiarios": "Empresas y asociaciones empresariales.",
+    "dotacion_economica": {
+      "2024": "400.000 €",
+      "2025": "400.000 €",
+      "2026": "400.000 €",
+      "2027": "400.000 €"
+    },
+    "requisitos_resumen": "Cumplir los requisitos previstos en las bases y la convocatoria.",
+    "_extracted_codigo_unico": "CC01.541A"
+  },
+  {
+    "codigo_unico": "CC01.322D",
+    "nombre": "Ayudas para la obtención de los permisos de conducción clases B, C y D",
+    "objetivo_resumido": "Mejorar el acceso al mercado laboral y la empleabilidad de los beneficiarios mediante la obtención de permisos de conducción.",
+    "beneficiarios": "Desempleadas mayores de 30 años, desempleados mayores de 45 años, y desempleados de larga duración mayores de 30 y menores de 45 años, empadronados en Asturias.",
+    "dotacion_economica": {
+      "2024": "150.000 €",
+      "2025": "150.000 €"
+    },
+    "requisitos_resumen": "Estar empadronado en el Principado de Asturias y cumplir alguna de las condiciones de beneficiario.",
+    "_extracted_codigo_unico": "CC01.322D"
+  },
+  {
+    "codigo_unico": "CC01.322L",
+    "nombre": "Fomento del Empleo Autónomo",
+    "objetivo_resumido": "Favorecer la creación de empleo por cuenta propia, promocionando la incorporación de personas desempleadas al Régimen Especial de Trabajadores Autónomos (RETA) o al Régimen Especial de Trabajadores del Mar (REMAR).",
+    "beneficiarios": "Personas trabajadoras que se den de alta como autónomos.",
+    "dotacion_economica": {
+      "2024": "2.500.000 €",
+      "2025": "2.500.000 €",
+      "2026": "2.500.000 €",
+      "2027": "2.500.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria correspondiente.",
+    "_extracted_codigo_unico": "CC01.322L"
+  },
+  {
+    "codigo_unico": "CC02.322L",
+    "nombre": "Fomento al emprendimiento innovador (Cheque Emprendedor)",
+    "objetivo_resumido": "Favorecer iniciativas emprendedoras innovadoras, fomentar el retorno y captación de talento, e incorporar personas a los regímenes de autónomos (RETA o REMAR).",
+    "beneficiarios": "Trabajadores autónomos.",
+    "dotacion_economica": {
+      "2024": "700.000 €",
+      "2025": "700.000 €",
+      "2026": "700.000 €",
+      "2027": "700.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria correspondiente.",
+    "_extracted_codigo_unico": "CC02.322L"
+  },
+  {
+    "codigo_unico": "CC03.322L",
+    "nombre": "Fomento del Autoempleo individual. Tarifa rural",
+    "objetivo_resumido": "Favorecer el desarrollo económico en concejos de menos de 3000 habitantes, apoyando el mantenimiento de la actividad económica y potenciando nuevas iniciativas.",
+    "beneficiarios": "Personas trabajadoras en concejos de menos de 3000 habitantes.",
+    "dotacion_economica": {
+      "2024": "4.000.000 €",
+      "2025": "4.200.000 €",
+      "2026": "4.200.000 €",
+      "2027": "4.200.000 €"
+    },
+    "requisitos_resumen": "A establecer en las bases reguladoras (en elaboración).",
+    "_extracted_codigo_unico": "CC03.322L"
+  },
+  {
+    "codigo_unico": "CC04.322L",
+    "nombre": "Fomento de la Cultura Emprendedora",
+    "objetivo_resumido": "Potenciar el conocimiento del trabajo autónomo y de la economía social, y fomentar el asociacionismo entre cooperativas, sociedades laborales y trabajadores autónomos.",
+    "beneficiarios": "Organizaciones de trabajadores autónomos y entidades asociativas de cooperativas y sociedades laborales.",
+    "dotacion_economica": {
+      "2024": "140.000 €",
+      "2025": "140.000 €",
+      "2026": "140.000 €",
+      "2027": "140.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria correspondiente.",
+    "_extracted_codigo_unico": "CC04.322L"
+  },
+  {
+    "codigo_unico": "CC05.322L",
+    "nombre": "Fomento del Autoempleo individual y colectivo",
+    "objetivo_resumido": "Fomentar el empleo mediante ayudas a la conciliación, incorporación de socios, consolidación, inversión, capitalización y transformación digital de las empresas de economía social y trabajadores autónomos.",
+    "beneficiarios": "Personas trabajadoras autónomas, sociedades cooperativas, sociedades laborales y personas físicas que se incorporen como socias a estas últimas.",
+    "dotacion_economica": {
+      "2024": "1.950.000 €",
+      "2025": "1.950.000 €",
+      "2026": "1.950.000 €",
+      "2027": "1.950.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria correspondiente.",
+    "_extracted_codigo_unico": "CC05.322L"
+  },
+  {
+    "codigo_unico": "CC01.622C",
+    "nombre": "Ayudas a empresas y talleres de artesanía para la asistencia a ferias y cursos de perfeccionamiento fuera del ámbito regional",
+    "objetivo_resumido": "Contribuir al perfeccionamiento profesional de los artesanos, facilitar el acceso de sus productos a nuevos mercados y mejorar la imagen exterior de la artesanía asturiana.",
+    "beneficiarios": "Empresas y talleres artesanos, personas físicas o jurídicas, residentes en Asturias e inscritos en el Registro de Empresas y Talleres Artesanos.",
+    "dotacion_economica": {
+      "2024": "50.000 €",
+      "2025": "50.000 €",
+      "2026": "50.000 €",
+      "2027": "50.000 €"
+    },
+    "requisitos_resumen": "Estar inscrito (o haber cursado inscripción con resolución positiva) en el Registro de Empresas y Talleres Artesanos del Principado de Asturias.",
+    "_extracted_codigo_unico": "CC01.622C"
+  },
+  {
+    "codigo_unico": "CC02.622C",
+    "nombre": "Ayudas Concurso de Pieza Única",
+    "objetivo_resumido": "Promover la innovación, el diseño y la calidad en la producción artesanal, asegurando el prestigio y la continuidad de los oficios artesanales.",
+    "beneficiarios": "Artesanos inscritos en el Registro de Empresas y Talleres Artesanos del Principado de Asturias, y artesanos del resto de España que cumplan los requisitos de su comunidad.",
+    "dotacion_economica": {
+      "2024": "2.500 €",
+      "2025": "2.500 €",
+      "2026": "2.500 €",
+      "2027": "2.500 €"
+    },
+    "requisitos_resumen": "Cumplir la normativa y requisitos en materia de artesanía de su Comunidad Autónoma.",
+    "_extracted_codigo_unico": "CC02.622C"
+  },
+  {
+    "codigo_unico": "CC03.622C",
+    "nombre": "Ayudas para las asociaciones de comerciantes para proyectos de promoción comercial",
+    "objetivo_resumido": "Financiar la incentivación del consumo y la revitalización del comercio de proximidad mediante actuaciones de promoción, para fomentar el consumo e incrementar su capacidad de atracción.",
+    "beneficiarios": "Asociaciones de comerciantes, asociaciones mixtas, y sus agrupaciones, uniones y federaciones, así como las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación de Avilés, Gijón y Oviedo.",
+    "dotacion_economica": {
+      "2024": "262.202 €",
+      "2025": "262.202 €",
+      "2026": "262.202 €",
+      "2027": "262.202 €"
+    },
+    "requisitos_resumen": "Estar inscrito en el registro correspondiente al menos dos años antes de la presentación de la solicitud.",
+    "_extracted_codigo_unico": "CC03.622C"
+  },
+  {
+    "codigo_unico": "CC04.622C",
+    "nombre": "Ayudas para Planes Estratégicos de Comercio y de Comercio y Turismo",
+    "objetivo_resumido": "Dinamizar y promocionar el comercio asturiano para hacerlo atractivo, moderno y competitivo, promoviendo la cooperación entre comercios.",
+    "beneficiarios": "Asociaciones de comerciantes, asociaciones mixtas y sus agrupaciones, legalmente constituidas y con una antigüedad de inscripción de al menos dos años.",
+    "dotacion_economica": {
+      "2024": "207.853 €",
+      "2025": "207.853 €",
+      "2026": "207.853 €",
+      "2027": "207.853 €"
+    },
+    "requisitos_resumen": "Actuar en municipios donde estén implantados Planes Estratégicos de Comercio o de Comercio y Turismo.",
+    "_extracted_codigo_unico": "CC04.622C"
+  },
+  {
+    "codigo_unico": "CC05.622C",
+    "nombre": "Ayudas a asociaciones de empresas y talleres artesanos para la organización de ferias, muestras y cursos de especialización profesional",
+    "objetivo_resumido": "Mejorar la comercialización de la producción artesana y el perfeccionamiento profesional de los artesanos mediante la organización de ferias, muestras y cursos.",
+    "beneficiarios": "Asociaciones de empresas y talleres artesanos (Línea 1) y entidades sin ánimo de lucro organizadoras de cursos de artesanía (Línea 2).",
+    "dotacion_economica": {
+      "Línea 1 (Ferias)": {
+        "2024": "150.000 €",
+        "2025": "200.000 €",
+        "2026": "200.000 €",
+        "2027": "200.000 €"
+      },
+      "Línea 2 (Formación)": {
+        "2024": "5.000 €",
+        "2025": "5.000 €",
+        "2026": "5.000 €",
+        "2027": "5.000 €"
+      }
+    },
+    "requisitos_resumen": "Ser una asociación legalmente constituida e inscrita en el registro correspondiente (Línea 1) o una entidad cultural sin ánimo de lucro (Línea 2).",
+    "_extracted_codigo_unico": "CC05.622C"
+  },
+  {
+    "codigo_unico": "CC06.622C",
+    "nombre": "Ayudas para inversiones en talleres de artesanía artística y creativa",
+    "objetivo_resumido": "Contribuir a la mejora del proceso productivo, la calidad y creatividad de los talleres artesanos, potenciando la compra de maquinaria y la adecuación de los locales.",
+    "beneficiarios": "Personas físicas o jurídicas, residentes en Asturias, inscritas en el Registro de Empresas y Talleres Artesanos.",
+    "dotacion_economica": {
+      "2024": "40.000 €",
+      "2025": "40.000 €",
+      "2026": "40.000 €",
+      "2027": "40.000 €"
+    },
+    "requisitos_resumen": "Estar inscrito (o haber cursado inscripción con resolución positiva) en el Registro de Empresas y Talleres Artesanos del Principado de Asturias.",
+    "_extracted_codigo_unico": "CC06.622C"
+  },
+  {
+    "codigo_unico": "CC07.622C",
+    "nombre": "Ayudas para la modernización del pequeño y mediano comercio",
+    "objetivo_resumido": "Acelerar la digitalización del comercio de proximidad financiando gastos e inversiones en herramientas y sistemas TIC para mejorar su gestión, conectividad y visibilidad.",
+    "beneficiarios": "Personas físicas o jurídicas, sociedades civiles y comunidades de bienes consideradas Pymes comerciales, con establecimientos en Asturias.",
+    "dotacion_economica": {
+      "2024": "355.000 €",
+      "2025": "355.000 €",
+      "2026": "355.000 €",
+      "2027": "355.000 €"
+    },
+    "requisitos_resumen": "Ser Pyme comercial con actividad en establecimientos comerciales ubicados en Asturias.",
+    "_extracted_codigo_unico": "CC07.622C"
+  },
+  {
+    "codigo_unico": "CC08.622C",
+    "nombre": "Ayudas para la modernización del comercio rural",
+    "objetivo_resumido": "Impulsar la implantación, modernización y digitalización de establecimientos comerciales en zonas rurales para aumentar su productividad y dinamizar la economía local.",
+    "beneficiarios": "Personas físicas o jurídicas, sociedades civiles y comunidades de bienes consideradas Pymes comerciales rurales en Asturias.",
+    "dotacion_economica": {
+      "2024": "80.000 €",
+      "2025": "250.000 €",
+      "2026": "250.000 €",
+      "2027": "250.000 €"
+    },
+    "requisitos_resumen": "Ser Pyme comercial rural dentro del ámbito territorial del Principado de Asturias.",
+    "_extracted_codigo_unico": "CC08.622C"
+  },
+  {
+    "codigo_unico": "CC01.722A",
+    "nombre": "Concesión de subvenciones para fortalecer tejido empresarial",
+    "objetivo_resumido": "Cofinanciar la organización de congresos y eventos de naturaleza empresarial para fomentar encuentros profesionales.",
+    "beneficiarios": "Promotores interesados en fomentar encuentros empresariales.",
+    "dotacion_economica": {
+      "2024": "90.000 €",
+      "2025": "90.000 €",
+      "2026": "90.000 €",
+      "2027": "90.000 €"
+    },
+    "requisitos_resumen": "A establecer en las bases reguladoras (en elaboración).",
+    "_extracted_codigo_unico": "CC01.722A"
+  },
+  {
+    "codigo_unico": "CC02.722A",
+    "nombre": "Concesión de subvenciones para apoyo al crecimiento de empresas en funcionamiento",
+    "objetivo_resumido": "Facilitar y potenciar el crecimiento empresarial cofinanciando proyectos dirigidos a ganar tamaño y dimensión empresarial.",
+    "beneficiarios": "Autónomos y pymes del sector privado.",
+    "dotacion_economica": {
+      "2024": "500.000 €",
+      "2025": "500.000 €",
+      "2026": "500.000 €",
+      "2027": "500.000 €"
+    },
+    "requisitos_resumen": "A establecer en las bases reguladoras (en elaboración).",
+    "_extracted_codigo_unico": "CC02.722A"
+  },
+  {
+    "codigo_unico": "CC01.422D",
+    "nombre": "Subvenciones para facilitar la formación de estudiantes universitarios y corregir situaciones de desigualdad",
+    "objetivo_resumido": "Apoyar la movilidad de estudiantes (Erasmus), facilitar el acceso a estudios de Máster y Grado y corregir desigualdades económicas para jóvenes con bajos ingresos.",
+    "beneficiarios": "Estudiantes de la Universidad de Oviedo, del centro asociado de la UNED en Asturias y de centros de enseñanzas artísticas superiores.",
+    "dotacion_economica": {
+      "2024": "303.000 €",
+      "2025": "417.000 €",
+      "2026": "417.000 €",
+      "2027": "417.000 €"
+    },
+    "requisitos_resumen": "Tener formalizada la matrícula en la Universidad de Oviedo o en el centro asociado de la UNED en Asturias, y contar con un expediente académico con nota media igual o superior a la establecida en la convocatoria.",
+    "_extracted_codigo_unico": "CC01.422D"
+  },
+  {
+    "codigo_unico": "CC02.422D",
+    "nombre": "Programa 'Severo Ochoa' de ayudas para la formación de investigadores predoctorales",
+    "objetivo_resumido": "Impulsar la formación, investigación y docencia de investigadores predoctorales mediante la realización de tesis doctorales y estancias breves en centros de prestigio.",
+    "beneficiarios": "Personas con titulación para acceder a estudios de doctorado y beneficiarios del programa 'Severo Ochoa' para estancias breves.",
+    "dotacion_economica": {
+      "2024": "358.848,07 €",
+      "2025": "848.758,06 € (y más correspondiente a convocatorias plurianuales)",
+      "2026": "4.302.771,13 € (y más correspondiente a convocatorias plurianuales)",
+      "2027": "6.339.607,14 € (y más correspondiente a convocatorias plurianuales)"
+    },
+    "requisitos_resumen": "Para la línea 1: Estar en posesión de título para acceder a doctorado, tener matrícula formalizada y un expediente académico con nota media igual o superior a la establecida. Para la línea 2: Ser beneficiario del programa predoctoral.",
+    "_extracted_codigo_unico": "CC02.422D"
+  },
+  {
+    "codigo_unico": "CC01.723B",
+    "nombre": "Subvenciones para la organización de jornadas técnicas",
+    "objetivo_resumido": "Apoyar la celebración de congresos, seminarios y actos similares para la difusión de nuevas técnicas, programas y normativas en materia de industria, minería y energía.",
+    "beneficiarios": "Entidades de derecho público o privado legalmente constituidas, con excepción de las administraciones públicas.",
+    "dotacion_economica": {
+      "2024": "15.000 €",
+      "2025": "15.000 €",
+      "2026": "15.000 €",
+      "2027": "15.000 €"
+    },
+    "requisitos_resumen": "Ser entidad de derecho público o privado, sin fines de lucro, y acreditar solvencia técnica, eficacia y experiencia.",
+    "_extracted_codigo_unico": "CC01.723B"
+  },
+  {
+    "codigo_unico": "CC02.723B",
+    "nombre": "Convocatoria de subvenciones en materia de energías y gases renovables (FTJ)",
+    "objetivo_resumido": "Promover las energías y gases renovables en la industria asturiana e impulsar el sector de empresas instaladoras.",
+    "beneficiarios": "Empresas privadas.",
+    "dotacion_economica": {
+      "2024": "300.000 €",
+      "2025": "150.000 €",
+      "2026": "2.700.000 €",
+      "2027": "4.000.000 €"
+    },
+    "requisitos_resumen": "Previsión de publicación de bases reguladoras y convocatoria en 2024.",
+    "_extracted_codigo_unico": "CC02.723B"
+  },
+  {
+    "codigo_unico": "CC03.723B",
+    "nombre": "Convocatoria plurianual de ayudas a la aceleración de inversiones en sectores estratégicos para la transición hacia una economía de cero emisiones (FTJ)",
+    "objetivo_resumido": "Acelerar las inversiones en sectores estratégicos (eficiencia energética, autoconsumo, almacenamiento, hidrógeno renovable) para favorecer la transición hacia una economía de cero emisiones.",
+    "beneficiarios": "Empresas privadas.",
+    "dotacion_economica": {
+      "2024": "0 €",
+      "2025": "6.050.000 €",
+      "2026": "18.000.000 €",
+      "2027": "24.000.000 €"
+    },
+    "requisitos_resumen": "Previsión de publicación de bases reguladoras y convocatoria en 2024.",
+    "_extracted_codigo_unico": "CC03.723B"
+  },
+  {
+    "codigo_unico": "CC04.723B",
+    "nombre": "Convocatoria de subvenciones en materia de eficiencia energética (FTJ)",
+    "objetivo_resumido": "Promover el ahorro y la mejora de la eficiencia energética en la industria asturiana e impulsar a las empresas instaladoras.",
+    "beneficiarios": "Empresas privadas.",
+    "dotacion_economica": {
+      "2024": "5.700.000 €",
+      "2025": "200.000 €",
+      "2026": "2.700.000 €",
+      "2027": "3.000.000 €"
+    },
+    "requisitos_resumen": "Previsión de publicación de bases reguladoras y convocatoria en 2024.",
+    "_extracted_codigo_unico": "CC04.723B"
+  },
+  {
+    "codigo_unico": "CC01.731A",
+    "nombre": "Subvenciones para la organización de jornadas técnicas (Energía y Minería)",
+    "objetivo_resumido": "Apoyar económicamente la celebración de congresos y actos similares para difundir nuevas técnicas, programas y normativas en industria, minería y energía.",
+    "beneficiarios": "Entidades de derecho público o privado legalmente constituidas, con excepción de las administraciones públicas.",
+    "dotacion_economica": {
+      "2024": "0 €",
+      "2025": "25.000 €",
+      "2026": "25.000 €",
+      "2027": "25.000 €"
+    },
+    "requisitos_resumen": "Ser entidad de derecho público o privado, sin fines de lucro, y acreditar solvencia técnica, eficacia y experiencia.",
+    "_extracted_codigo_unico": "CC01.731A"
+  },
+  {
+    "codigo_unico": "CC02.731A",
+    "nombre": "Subvenciones para promover la implantación de las comunidades energéticas (FTJ)",
+    "objetivo_resumido": "Impulsar el desarrollo de las comunidades energéticas en Asturias para que la ciudadanía acceda a una energía más renovable, responsable y participativa.",
+    "beneficiarios": "Ayuntamientos, autónomos, pequeñas empresas, particulares, asociaciones sin ánimo de lucro y comunidades de vecinos que participen en una comunidad energética.",
+    "dotacion_economica": {
+      "2024": "0 €",
+      "2025": "150.000 €",
+      "2026": "200.000 €",
+      "2027": "150.000 €"
+    },
+    "requisitos_resumen": "Bases reguladoras en tramitación.",
+    "_extracted_codigo_unico": "CC02.731A"
+  },
+  {
+    "codigo_unico": "CC03.731A",
+    "nombre": "Subvenciones para el uso de Energías Renovables y para Acciones de Ahorro y Eficiencia Energética",
+    "objetivo_resumido": "Reducir los gases de efecto invernadero mediante el fomento de energías renovables (biomasa, geotermia, solar, etc.) y la movilidad sostenible (vehículos eléctricos, puntos de recarga).",
+    "beneficiarios": "Empresas privadas, trabajadores autónomos, particulares, entidades sin ánimo de lucro y comunidades de propietarios.",
+    "dotacion_economica": {
+      "2024": "2.000.000 €",
+      "2025": "2.500.000 €",
+      "2026": "2.500.000 €",
+      "2027": "2.500.000 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos de las bases reguladoras.",
+    "_extracted_codigo_unico": "CC03.731A"
+  },
+  {
+    "codigo_unico": "CC01.741G",
+    "nombre": "Subvenciones para Concursos de Entibadores y otras actividades mineras",
+    "objetivo_resumido": "Recuperar, fomentar y mantener las profesiones y técnicas tradicionales del sector minero, como la entibación y el bateo.",
+    "beneficiarios": "Asociaciones, clubes deportivos, sindicatos del sector y otras entidades sin ánimo de lucro legalmente constituidas.",
+    "dotacion_economica": {
+      "2024": "8.000 €",
+      "2025": "9.000 €",
+      "2026": "9.000 €",
+      "2027": "9.000 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos de las bases reguladoras.",
+    "_extracted_codigo_unico": "CC01.741G"
+  },
+  {
+    "codigo_unico": "CC01.322K",
+    "nombre": "Financiación de proyectos empresariales para Pymes en prevención de riesgos laborales",
+    "objetivo_resumido": "Promocionar la integración preventiva, mejorar los sistemas de prevención y fomentar la competitividad empresarial mediante proyectos, inversiones y formación en prevención de riesgos laborales.",
+    "beneficiarios": "Empresas cuya actividad se desarrolle en Asturias.",
+    "dotacion_economica": {
+      "2024": "750.000 €",
+      "2025": "750.000 €",
+      "2026": "750.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC01.322K"
+  },
+  {
+    "codigo_unico": "CC02.322K",
+    "nombre": "Integración preventiva en Centros Especiales de Empleo (CEE)",
+    "objetivo_resumido": "Incentivar a los centros especiales de empleo (que no sean empresa) a desarrollar proyectos, inversiones y actuaciones que mejoren las condiciones de seguridad y salud laboral de sus trabajadores.",
+    "beneficiarios": "Centros especiales de empleo que no sean empresa cuya actividad se desarrolle en Asturias.",
+    "dotacion_economica": {
+      "2024": "5.000 €",
+      "2025": "5.000 €",
+      "2026": "5.000 €",
+      "2027": "5.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC02.322K"
+  },
+  {
+    "codigo_unico": "CC03.322K",
+    "nombre": "Desarrollo de información, investigación y formación en materia preventiva laboral",
+    "objetivo_resumido": "Incentivar a entidades sin ánimo de lucro para desarrollar proyectos (jornadas, cursos, congresos) en materia de prevención de riesgos laborales para mejorar las condiciones de trabajo en Asturias.",
+    "beneficiarios": "Entidades sin ánimo de lucro.",
+    "dotacion_economica": {
+      "2024": "36.000 €",
+      "2025": "36.000 €",
+      "2026": "36.000 €",
+      "2027": "36.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC03.322K"
+  },
+  {
+    "codigo_unico": "CC04.322K",
+    "nombre": "Realización de actividades en el ámbito de la prevención de riesgos laborales",
+    "objetivo_resumido": "Promover la mejora de las condiciones de seguridad y salud en el trabajo, especialmente en las pequeñas empresas.",
+    "beneficiarios": "Organizaciones empresariales y sindicales intersectoriales más representativas en Asturias y sus fundaciones.",
+    "dotacion_economica": {
+      "2024": "416.706,04 €",
+      "2025": "386.863,35 €",
+      "2026": "425.000 €",
+      "2027": "425.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC04.322K"
+  },
+  {
+    "codigo_unico": "CC01.322A",
+    "nombre": "Financiación de Planes de empleo para Entidades Locales en el marco de itinerarios integrados de activación",
+    "objetivo_resumido": "Mejorar la ocupación de personas desempleadas, especialmente en riesgo de exclusión social, financiando contratos temporales en Entidades Locales.",
+    "beneficiarios": "Entidades locales del Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "14.000.000 €",
+      "2025": "14.500.000 €",
+      "2026": "14.500.000 €",
+      "2027": "14.500.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC01.322A"
+  },
+  {
+    "codigo_unico": "CC02.322A",
+    "nombre": "Contratos formativos para la obtención de la práctica profesional para jóvenes en Entidades Locales",
+    "objetivo_resumido": "Mejorar la ocupación de jóvenes menores de 30 años (Garantía Juvenil) financiando contratos formativos para la obtención de práctica profesional en Entidades Locales.",
+    "beneficiarios": "Entidades locales del Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "4.500.000 €",
+      "2025": "5.000.000 €",
+      "2026": "5.000.000 €",
+      "2027": "5.000.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC02.322A"
+  },
+  {
+    "codigo_unico": "CC03.322A",
+    "nombre": "Financiación de costes salariales de personal técnico en gestión de desarrollo local",
+    "objetivo_resumido": "Fomentar la iniciativa empresarial, el empleo y el desarrollo económico local financiando los costes salariales de personal técnico en las entidades locales.",
+    "beneficiarios": "Entidades locales del Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "2.000.000 €",
+      "2025": "2.500.000 €",
+      "2026": "2.500.000 €",
+      "2027": "2.500.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC03.322A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS20.722A",
+    "nombre": "Financiación de proyectos empresariales para Pymes",
+    "objetivo_resumido": "Favorecer el acceso a la financiación de proyectos de inversión mediante la bonificación de los costes del aval, para mejorar la competitividad de las pymes asturianas.",
+    "beneficiarios": "Empresas de sector industrial y de servicios de apoyo industrial.",
+    "dotacion_economica": {
+      "2024": "500.000 €",
+      "2025": "500.000 €",
+      "2026": "500.000 €",
+      "2027": "500.000 €"
+    },
+    "requisitos_resumen": "Ser Pyme.",
+    "_extracted_codigo_unico": "CCSEKUENS20.722A"
+  },
+  {
+    "codigo_unico": "CC04.322A",
+    "nombre": "Financiar personas trabajadoras con discapacidad en Centros Especiales de Empleo",
+    "objetivo_resumido": "Mejorar la inclusión en el mercado laboral de las personas con discapacidad, apoyando la viabilidad económica de los Centros Especiales de Empleo mediante la subvención del coste salarial de la plantilla y de las unidades de apoyo a la actividad profesional.",
+    "beneficiarios": "Centros Especiales de Empleo, inscritos como tales en el Registro de Centros Especiales de Empleo del Principado de Asturias.",
+    "dotacion_economica": {
+      "Línea 1 (Coste salarial general)": "Aprox. 18.5M € anuales",
+      "Línea 2 (Coste salarial dificultades especiales)": "Aprox. 1.39M € anuales",
+      "Línea 3 (Unidades de apoyo)": "Aprox. 600.000 € anuales (excepto 2024 con 327.000 €)"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria correspondiente. No hay un importe máximo por ayuda.",
+    "_extracted_codigo_unico": "CC04.322A"
+  },
+  {
+    "codigo_unico": "CC05.322A",
+    "nombre": "Mejorar la inclusión en el mercado laboral de las personas en riesgo de exclusión social",
+    "objetivo_resumido": "Apoyar la inserción laboral de personas en situación de exclusión social en empresas de inserción, financiando los costes laborales y los servicios de acompañamiento.",
+    "beneficiarios": "Empresas de Inserción calificadas y registradas como tales con centro de trabajo en el Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "282.504,40 €",
+      "2025": "404.000 €",
+      "2026": "404.000 €",
+      "2027": "404.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria.",
+    "_extracted_codigo_unico": "CC05.322A"
+  },
+  {
+    "codigo_unico": "CC06.322A",
+    "nombre": "Mejorar las posibilidades de ocupación de las personas jóvenes desempleadas",
+    "objetivo_resumido": "Incentivar la contratación de personas jóvenes desempleadas menores de 30 años (inscritas en Garantía Juvenil) mediante contratos formativos (en alternancia o para la práctica profesional).",
+    "beneficiarios": "Empresas con centros de trabajo en Asturias, no dependientes ni vinculadas a administraciones públicas.",
+    "dotacion_economica": {
+      "Total anual": "1.000.000 €"
+    },
+    "requisitos_resumen": "Presentar la solicitud junto con la documentación requerida en la convocatoria. La subvención no puede superar el 50% del coste salarial.",
+    "_extracted_codigo_unico": "CC06.322A"
+  },
+  {
+    "codigo_unico": "CC07.322A",
+    "nombre": "Programa 'Investigo Asturias' de contratación de jóvenes desempleados para investigación e innovación",
+    "objetivo_resumido": "Financiar la contratación de personas jóvenes desempleadas (Garantía Juvenil) por organismos de investigación, universidades, centros tecnológicos y empresas para desarrollar actividades de I+D+i.",
+    "beneficiarios": "Organismos de investigación y difusión, universidades públicas, centros tecnológicos, entidades públicas y privadas sin ánimo de lucro y empresas que inviertan en I+D+i.",
+    "dotacion_economica": {
+      "2025": "1.400.000 €",
+      "2026": "1.400.000 €",
+      "2027": "1.400.000 €"
+    },
+    "requisitos_resumen": "Presentar la documentación requerida en la convocatoria. Posibilidad de pago anticipado del 75%.",
+    "_extracted_codigo_unico": "CC07.322A"
+  },
+  {
+    "codigo_unico": "CC8.322A",
+    "nombre": "Programas de acompañamiento para el empleo y acciones de orientación y formación",
+    "objetivo_resumido": "Subvencionar la realización de proyectos integrales de empleo y acciones de orientación y formación para mejorar la empleabilidad de las personas desempleadas o con precariedad laboral.",
+    "beneficiarios": "Entidades sin ánimo de lucro.",
+    "dotacion_economica": {
+      "Línea 1 (Proyectos integrales)": "Aprox. 3.6M € anuales",
+      "Línea 2 (Orientación y formación)": "Variable, desde 1.8M € en 2024 hasta 4.5M € en 2025"
+    },
+    "requisitos_resumen": "Ser entidad sin ánimo de lucro con experiencia en la realización de estos programas.",
+    "_extracted_codigo_unico": "CC8.322A"
+  },
+  {
+    "codigo_unico": "CC09-322A",
+    "nombre": "Competencias digitales para el empleo (Fondos MRR)",
+    "objetivo_resumido": "Mejorar las capacidades digitales de mujeres desempleadas para impulsar el emprendimiento y el desarrollo rural y reducir la brecha de género, financiando acciones formativas.",
+    "beneficiarios": "Entidades de formación inscritas en el registro de centros colaboradores, siendo las destinatarias últimas las personas trabajadoras desempleadas.",
+    "dotacion_economica": {
+      "2024": "1.763.946,48 €",
+      "2025": "2.025.291,76 €"
+    },
+    "requisitos_resumen": "Estar inscrito en el registro de centros y especialidades formativas de la CA de Asturias o del SEPE.",
+    "_extracted_codigo_unico": "CC09-322A"
+  },
+  {
+    "codigo_unico": "CC01.322C",
+    "nombre": "Ejecución de proyectos innovadores de Inclusión Sociolaboral",
+    "objetivo_resumido": "Desarrollar proyectos innovadores en los ámbitos del empleo y la inclusión social para mejorar la empleabilidad de las personas participantes.",
+    "beneficiarios": "Organismos de investigación, universidades, centros tecnológicos, entidades públicas y privadas sin ánimo de lucro y empresas.",
+    "dotacion_economica": {
+      "2024": "425.000 €",
+      "2025": "750.000 €",
+      "2026": "75.000 €",
+      "2027": "Sin presupuesto"
+    },
+    "requisitos_resumen": "Cumplir los requisitos de las bases y la convocatoria. Una misma entidad no podrá superar los 60.000€ en subvenciones.",
+    "_extracted_codigo_unico": "CC01.322C"
+  },
+  {
+    "codigo_unico": "CC02.322C",
+    "nombre": "Programa Joven Ocúpate",
+    "objetivo_resumido": "Posibilitar a jóvenes (16-29 años, Garantía Juvenil) con dificultades de inserción la obtención de formación cualificada y habilidades laborales mediante acciones de formación en alternancia con el empleo.",
+    "beneficiarios": "Entidades locales, sus organismos autónomos, asociaciones, fundaciones y otras entidades sin ánimo de lucro.",
+    "dotacion_economica": {
+      "2024": "2.185.216,31 €",
+      "2025": "4.474.743,03 €",
+      "2026": "2.289.526,72 €",
+      "2027": "No presupuestado"
+    },
+    "requisitos_resumen": "Ser una de las entidades promotoras descritas y presentar un proyecto conforme a la convocatoria.",
+    "_extracted_codigo_unico": "CC02.322C"
+  },
+  {
+    "codigo_unico": "CC03.322C",
+    "nombre": "Programas de Escuelas Taller",
+    "objetivo_resumido": "Posibilitar la inserción laboral de menores de 30 años desempleados a través de la cualificación y profesionalización en proyectos mixtos de empleo y formación.",
+    "beneficiarios": "Entidades locales, sus organismos autónomos, asociaciones, fundaciones y otras entidades sin ánimo de lucro.",
+    "dotacion_economica": {
+      "2024": "3.389.566 €",
+      "2025": "6.021.787,20 €",
+      "2026": "3.256.161,00 €",
+      "2027": "No presupuestado"
+    },
+    "requisitos_resumen": "Ser una de las entidades promotoras descritas y presentar un proyecto conforme a la convocatoria.",
+    "_extracted_codigo_unico": "CC03.322C"
+  },
+  {
+    "codigo_unico": "CC04.322C",
+    "nombre": "Programas de Talleres de Empleo",
+    "objetivo_resumido": "Posibilitar la inserción laboral de mayores de 30 años desempleados a través de la cualificación y profesionalización en proyectos mixtos de empleo y formación.",
+    "beneficiarios": "Entidades locales, sus organismos autónomos, asociaciones, fundaciones y otras entidades sin ánimo de lucro.",
+    "dotacion_economica": {
+      "2024": "14.895.104,40 €",
+      "2025": "19.631.364 €",
+      "2026": "11.586.400 €",
+      "2027": "Sin presupuesto"
+    },
+    "requisitos_resumen": "Ser una de las entidades promotoras descritas y presentar un proyecto conforme a la convocatoria.",
+    "_extracted_codigo_unico": "CC04.322C"
+  },
+  {
+    "codigo_unico": "CC01.322J",
+    "nombre": "Planes de formación de ámbito autonómico",
+    "objetivo_resumido": "Financiar planes de formación para el diálogo social, programas de formación transversales (certificados profesionales) y programas para ocupados y desempleados, para mejorar la productividad, competitividad y empleabilidad.",
+    "beneficiarios": "Organizaciones sindicales y empresariales (Línea 1), Centros y Entidades colaboradoras, empresas y personas trabajadoras ocupadas y desempleadas (resto de líneas).",
+    "dotacion_economica": "Variable y compleja, con dotaciones anuales totales superiores a 30M € distribuidas en 9 líneas.",
+    "requisitos_resumen": "Cumplir los requisitos específicos de cada línea, detallados en la normativa sectorial correspondiente.",
+    "_extracted_codigo_unico": "CC01.322J"
+  },
+  {
+    "codigo_unico": "CC02.322J",
+    "nombre": "Reskilling y upskilling de la población activa ligado a cualificaciones profesionales (Fondos MRR)",
+    "objetivo_resumido": "Modernizar la formación profesional y conceder subvenciones para acciones de Reskilling y Upskilling de la población activa, vinculadas a cualificaciones en sectores estratégicos.",
+    "beneficiarios": "Empresas, agrupaciones empresariales, y entidades sin ánimo de lucro con centro de trabajo en Asturias.",
+    "dotacion_economica": {
+      "2024": "3.969.561,87 €",
+      "2025": "551.511,00 €"
+    },
+    "requisitos_resumen": "Presentar proyectos de formación y, en su caso, de acompañamiento para la acreditación de competencias. Para agrupaciones, deben nombrar un representante único.",
+    "_extracted_codigo_unico": "CC02.322J"
+  },
+  {
+    "codigo_unico": "CCSEKUENS01.521A",
+    "nombre": "Subvenciones en el marco del Proyecto RETECH CIBERREG",
+    "objetivo_resumido": "Potenciar la participación de empresas y asociaciones para impulsar la adopción y desarrollo de medidas de ciberseguridad en el sector empresarial.",
+    "beneficiarios": "Empresas, asociaciones empresariales.",
+    "dotacion_economica": {
+      "2024": "-",
+      "2025": "1.900.000 €",
+      "2026": "325.000 €",
+      "2027": "-"
+    },
+    "requisitos_resumen": "Ser empresas o asociaciones empresariales. Bases reguladoras en elaboración.",
+    "_extracted_codigo_unico": "CCSEKUENS01.521A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS02.541A",
+    "nombre": "Ejecución de proyectos de I+D en empresas (Programa RIS3-Empresa)",
+    "objetivo_resumido": "Incentivar la ejecución de proyectos de investigación industrial, desarrollo tecnológico o estudios de viabilidad en el Principado de Asturias dentro de los ámbitos de la estrategia Asturias-RIS3.",
+    "beneficiarios": "Empresas.",
+    "dotacion_economica": {
+      "2024": "6.000.000 € (ampliables en 4.000.000 €)",
+      "2025": "6.500.000 € (ampliables en 4.000.000 €)",
+      "2026": "6.500.000 € (ampliables en 4.000.000 €)",
+      "2027": "7.000.000 € (ampliables en 4.000.000 €)"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos de las bases reguladoras. Importe máximo por ayuda: 140.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS02.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS03.541A",
+    "nombre": "Planes de actuación para Centros de I+D+i empresariales (Programa RIS3-Empresa)",
+    "objetivo_resumido": "Apoyar la ejecución de los planes de actuación de los Centros de I+D+i de empresas en el Principado de Asturias.",
+    "beneficiarios": "Centros de I+D+i empresariales.",
+    "dotacion_economica": {
+      "2024": "3.500.000 € (ampliables en 3.000.000 €)",
+      "2025": "3.750.000 € (ampliables en 3.000.000 €)",
+      "2026": "4.000.000 € (ampliables en 3.000.000 €)",
+      "2027": "4.250.000 € (ampliables en 3.000.000 €)"
+    },
+    "requisitos_resumen": "Cumplir los requisitos de las bases reguladoras. Importe máximo de 140.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS03.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS04.541A",
+    "nombre": "Subvenciones a empresas de base tecnológica (Programa RIS3-Empresa)",
+    "objetivo_resumido": "Apoyar la creación de nuevas empresas de base tecnológica y favorecer la consolidación de las ya existentes.",
+    "beneficiarios": "Pequeñas empresas innovadoras.",
+    "dotacion_economica": {
+      "2024": "1.400.000 € (ampliables en 700.000 €)",
+      "2025": "1.400.000 € (ampliables en 700.000 €)",
+      "2026": "1.400.000 € (ampliables en 700.000 €)",
+      "2027": "1.400.000 € (ampliables en 700.000 €)"
+    },
+    "requisitos_resumen": "Ser pequeña empresa innovadora. Importe máximo por ayuda: 120.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS04.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS05.541A",
+    "nombre": "Subvenciones a empresas para su transformación digital",
+    "objetivo_resumido": "Favorecer la implementación productiva de tecnologías de la Industria Conectada 4.0 mediante inversiones en activos fijos que mejoren la competitividad.",
+    "beneficiarios": "Empresas del sector industrial y de servicios de apoyo industrial.",
+    "dotacion_economica": {
+      "2024": "900.000 € (ampliables en 450.000 €)",
+      "2025": "700.000 € (ampliables en 350.000 €)",
+      "2026": "1.000.000 € (ampliables en 500.000 €)",
+      "2027": "1.000.000 € (ampliables en 500.000 €)"
+    },
+    "requisitos_resumen": "Ser empresa del sector industrial y de servicios de apoyo industrial. Importe máximo por ayuda: 300.000 € (mínimis).",
+    "_extracted_codigo_unico": "CCSEKUENS05.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS06.541A",
+    "nombre": "Proyectos I+D+i Hiperautomatización (FTJ)",
+    "objetivo_resumido": "Incentivar la ejecución de proyectos de investigación industrial y desarrollo tecnológico en el ámbito de la Hiperautomatización.",
+    "beneficiarios": "Empresas.",
+    "dotacion_economica": {
+      "2024": "Convocatoria de 6.000.000 € (ampliables 3.000.000 €)",
+      "2025": "Convocatoria de 6.000.000 € (ampliables 3.000.000 €)"
+    },
+    "requisitos_resumen": "Ser empresa del sector industrial y de servicios de apoyo industrial. Importe máximo por ayuda: 300.000 € (mínimis).",
+    "_extracted_codigo_unico": "CCSEKUENS06.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS07.541A",
+    "nombre": "Realización de proyectos de I+D+i por organismos públicos de investigación en colaboración con empresa",
+    "objetivo_resumido": "Promover la colaboración entre organismos públicos de investigación y empresas para orientar la investigación de los centros.",
+    "beneficiarios": "Organismos públicos de investigación.",
+    "dotacion_economica": {
+      "2024": "700.000 € (ampliables 350.000 €)",
+      "2025": "700.000 € (ampliables 350.000 €)",
+      "2026": "700.000 € (ampliables 350.000 €)",
+      "2027": "700.000 € (ampliables 350.000 €)"
+    },
+    "requisitos_resumen": "Ser organismo público de investigación.",
+    "_extracted_codigo_unico": "CCSEKUENS07.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS08.541A",
+    "nombre": "Programa Asturias (ayudas CCTT renovación)",
+    "objetivo_resumido": "Mejorar la competencia y las infraestructuras de los Centros Tecnológicos, abrir nuevas líneas de actividad y favorecer la colaboración y sinergias entre ellos.",
+    "beneficiarios": "Centros Tecnológicos y Centros de Apoyo a la Innovación Tecnológica del Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "1.000.000 € (ampliables en 500.000 €)",
+      "2025": "-",
+      "2026": "1.000.000 € (ampliables en 500.000 €)",
+      "2027": "1.000.000 € (ampliables en 500.000 €)"
+    },
+    "requisitos_resumen": "Ser Centro Tecnológico o Centro de Apoyo a la Innovación Tecnológica del Principado de Asturias.",
+    "_extracted_codigo_unico": "CCSEKUENS08.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS09.541A",
+    "nombre": "Apoyo a la transferencia de tecnología e internacionalización de la I+D+i",
+    "objetivo_resumido": "Promover la alineación de las entidades asturianas con las políticas europeas de I+D+i, fomentando la transferencia de tecnología transnacional y los acuerdos internacionales.",
+    "beneficiarios": "Organismos y centros públicos de I+D, universidad, entidades públicas y privadas, empresas, Centros Tecnológicos, consorcios y asociaciones empresariales que realicen proyectos de I+D+i.",
+    "dotacion_economica": {
+      "2024": "1.200.000 € (ampliables en 450.000 €)",
+      "2025": "900.000 € (ampliables en 450.000 €)",
+      "2026": "900.000 € (ampliables en 450.000 €)",
+      "2027": "900.000 € (ampliables en 450.000 €)"
+    },
+    "requisitos_resumen": "Ser organismo o centro público de I+D, o empresa/entidad pública o privada del ámbito de I+D. Importe máximo por ayuda: Minimis.",
+    "_extracted_codigo_unico": "CCSEKUENS09.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS10.541A",
+    "nombre": "Misiones Científicas",
+    "objetivo_resumido": "Apoyar actividades para el diseño y desarrollo de nuevos proyectos que contribuyan a abordar los grandes retos de la economía y la sociedad asturiana.",
+    "beneficiarios": "Empresas y organismos, entidades y centros de I+D+i.",
+    "dotacion_economica": {
+      "2024": "800.000 € (ampliables en 400.000 €)",
+      "2025": "800.000 € (ampliables en 400.000 €)",
+      "2026": "800.000 € (ampliables en 400.000 €)",
+      "2027": "800.000 € (ampliables en 400.000 €)"
+    },
+    "requisitos_resumen": "Ser consorcios multisectoriales.",
+    "_extracted_codigo_unico": "CCSEKUENS10.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS11.541A",
+    "nombre": "Apoyo a la difusión de la I+D+i en red (ferias, congresos científicos…)",
+    "objetivo_resumido": "Apoyar la celebración de congresos científicos y la realización de actividades de difusión y divulgación científica y tecnológica.",
+    "beneficiarios": "Organismos y centros públicos de I+D, universidad y entidades e instituciones sanitarias y centros tecnológicos.",
+    "dotacion_economica": {
+      "2024": "150.000 € (ampliables en 75.000 €)",
+      "2025": "150.000 € (ampliables en 75.000 €)",
+      "2026": "200.000 € (ampliables en 100.000 €)",
+      "2027": "200.000 € (ampliables en 100.000 €)"
+    },
+    "requisitos_resumen": "Ser entidad del entorno de la I+D+i y la ciencia. Importe máximo por ayuda: Mínimis.",
+    "_extracted_codigo_unico": "CCSEKUENS11.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS12.541A",
+    "nombre": "Subvenciones a grupos de investigación",
+    "objetivo_resumido": "Apoyar a los grupos de investigación que desarrollen su actividad en Asturias para reconocer y promover la investigación de calidad, la transferencia de conocimiento y la internacionalización.",
+    "beneficiarios": "Organismos públicos de investigación de la Administración General del Estado, Universidad Pública, Centros públicos de I+D y entidades e instituciones sanitarias ubicados en Asturias.",
+    "dotacion_economica": {
+      "2024-2025": "7.500.000 € (ampliables en 3.750.000 €)",
+      "2026-2027": "8.000.000 € (ampliables en 4.000.000 €)"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos de las bases reguladoras. Convocatoria bianual.",
+    "_extracted_codigo_unico": "CCSEKUENS12.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS13.541A",
+    "nombre": "Programa Margarita Salas y formación Postdoctoral",
+    "objetivo_resumido": "Apoyar la contratación de investigadores doctores junior con experiencia postdoctoral internacional en centros de I+D+i de Asturias para potenciar su formación y la producción científica.",
+    "beneficiarios": "Personal investigador.",
+    "dotacion_economica": {
+      "2024": "650.000 € (ampliables en 325.000 €)",
+      "2025": "800.000 € (ampliables en 400.000 €)",
+      "2026": "900.000 € (ampliables en 450.000 €)",
+      "2027": "1.000.000 € (ampliables en 500.000 €)"
+    },
+    "requisitos_resumen": "Ser organismo de investigación en Asturias que contrate al personal.",
+    "_extracted_codigo_unico": "CCSEKUENS13.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS14.541A",
+    "nombre": "Fomento de vocaciones científicas",
+    "objetivo_resumido": "Promover que los estudiantes universitarios se inicien en tareas de investigación vinculadas con sus estudios y facilitar su futura orientación profesional o investigadora.",
+    "beneficiarios": "Estudiantes matriculados en un máster oficial impartido en la Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "50.000 € (ampliables en 25.000 €)",
+      "2025": "50.000 € (ampliables en 25.000 €)",
+      "2026": "50.000 € (ampliables en 25.000 €)",
+      "2027": "50.000 € (ampliables en 25.000 €)"
+    },
+    "requisitos_resumen": "Los que determine la convocatoria.",
+    "_extracted_codigo_unico": "CCSEKUENS14.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS15.541A",
+    "nombre": "Doctorados Industriales",
+    "objetivo_resumido": "Fomentar la realización de estudios de postgrado (doctorado) y la investigación, incrementando la producción científica y la transferencia de conocimiento en un entorno empresarial.",
+    "beneficiarios": "Personas que estén en posesión de título para acceder a estudios de doctorado, con matrícula formalizada en la Universidad de Oviedo y con un expediente académico con nota media mínima.",
+    "dotacion_economica": {
+      "2024": "100.000 € (ampliables en 75.000 €)",
+      "2025": "150.000 € (ampliables en 100.000 €)",
+      "2026": "200.000 € (ampliables en 125.000 €)",
+      "2027": "250.000 € (ampliables en 150.000 €)"
+    },
+    "requisitos_resumen": "Tener formalizada la matrícula en un programa de doctorado de la Universidad de Oviedo y contar con el expediente académico requerido.",
+    "_extracted_codigo_unico": "CCSEKUENS15.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS16.541A",
+    "nombre": "Programa Jovellanos",
+    "objetivo_resumido": "Facilitar la inserción laboral de titulados y estimular su demanda en el sector privado para favorecer su carrera profesional y estabilizarse, incrementando la competitividad de la I+D+i en las empresas.",
+    "beneficiarios": "Empresas y Centros tecnológicos.",
+    "dotacion_economica": {
+      "2024": "750.000 € (ampliables en 375.000 €)",
+      "2025": "1.000.000 € (ampliables en 500.000 €)",
+      "2026": "1.000.000 € (ampliables en 500.000 €)",
+      "2027": "1.000.000 € (ampliables en 500.000 €)"
+    },
+    "requisitos_resumen": "Ser empresa con actividad en I+D o Centro Tecnológico.",
+    "_extracted_codigo_unico": "CCSEKUENS16.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS17.541A",
+    "nombre": "Creación de tejido productivo innovador",
+    "objetivo_resumido": "Incrementar la competitividad y la innovación en la región apoyando la creación de tejido productivo innovador por parte de doctores e impulsando proyectos de emprendimiento.",
+    "beneficiarios": "Titulado universitario con doctorado.",
+    "dotacion_economica": {
+      "2024": "100.000 € (ampliables en 50.000 €)",
+      "2025": "100.000 € (ampliables en 50.000 €)",
+      "2026": "100.000 € (ampliables en 50.000 €)",
+      "2027": "100.000 € (ampliables en 50.000 €)"
+    },
+    "requisitos_resumen": "Ser titulado universitario con doctorado.",
+    "_extracted_codigo_unico": "CCSEKUENS17.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS18.541A",
+    "nombre": "Programa de movilidad de RRHH entre empresas y mundo académico (Programa RIS3-Empresa)",
+    "objetivo_resumido": "Incentivar la movilidad de personal investigador entre las empresas y el ámbito académico para mejorar la transferencia de conocimiento.",
+    "beneficiarios": "Empresas que desarrollan actividad en I+D+i.",
+    "dotacion_economica": {
+      "2024": "100.000 € (ampliables en 50.000 €)",
+      "2025": "0 €",
+      "2026": "0 €",
+      "2027": "0 €"
+    },
+    "requisitos_resumen": "Ser empresa con actividad en I+D. El importe máximo por ayuda es de 50.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS18.541A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS19.722A",
+    "nombre": "Programa de semilleros de empresa en centros de empresas públicos",
+    "objetivo_resumido": "Financiar el servicio de asesoramiento a emprendedores denominado 'Semillero de empresas' que se presta en los centros públicos.",
+    "beneficiarios": "Centros de Empresas públicos del Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "240.000 € (ampliables en 120.000 €)",
+      "2025": "240.000 € (ampliables en 120.000 €)",
+      "2026": "240.000 € (ampliables en 120.000 €)",
+      "2027": "240.000 € (ampliables en 120.000 €)"
+    },
+    "requisitos_resumen": "Ser un Centro de Empresas público. El importe máximo por ayuda es de 25.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS19.722A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS21.722A",
+    "nombre": "Subvenciones con destino a clústeres",
+    "objetivo_resumido": "Favorecer la competitividad de las empresas asturianas fomentando la cooperación empresarial y el desarrollo de proyectos innovadores a través de organizaciones clúster.",
+    "beneficiarios": "Clústeres.",
+    "dotacion_economica": {
+      "2024": "350.000 € (ampliables en 175.000 €)",
+      "2025": "500.000 € (ampliables en 250.000 €)",
+      "2026": "500.000 € (ampliables en 250.000 €)",
+      "2027": "500.000 € (ampliables en 250.000 €)"
+    },
+    "requisitos_resumen": "Ser clúster asturiano. El importe máximo por ayuda es de 60.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS21.722A"
+  },
+  {
+    "codigo_unico": "CCSEKUENS22.723D",
+    "nombre": "Proyectos de inversión empresarial",
+    "objetivo_resumido": "Promover la realización de proyectos de inversión empresarial que se lleven a cabo por empresas en el ámbito territorial de Asturias.",
+    "beneficiarios": "Empresas del sector industrial y de servicios de apoyo industrial.",
+    "dotacion_economica": {
+      "2024": "2.354.118,99 € (con cargo a presupuestos de 2024 y 2025)",
+      "2025": "345.881,00 €",
+      "2026": "1.500.000 €",
+      "2027": "1.500.000 €"
+    },
+    "requisitos_resumen": "Ser empresa del sector industrial y de servicios de apoyo industrial. El importe máximo está sujeto a los límites del reglamento de exención por categorías para ayudas a la inversión con finalidad regional.",
+    "_extracted_codigo_unico": "CCSEKUENS22.723D"
+  },
+  {
+    "codigo_unico": "CCSEKUENS23.723D",
+    "nombre": "Promoción internacional de las empresas del Principado de Asturias",
+    "objetivo_resumido": "Favorecer la internacionalización de las empresas asturianas, apoyando proyectos de promoción exterior, programas en colaboración con ASTUREX y la contratación de técnicos de comercio exterior.",
+    "beneficiarios": "Empresas (Pymes).",
+    "dotacion_economica": {
+      "2024": "900.000 € (ampliables en 900.000 €)",
+      "2025": "1.000.000 € (ampliables en 1.000.000 €)",
+      "2026": "1.000.000 € (ampliables en 1.000.000 €)",
+      "2027": "1.000.000 € (ampliables en 1.000.000 €)"
+    },
+    "requisitos_resumen": "Ser Pyme. El importe máximo por ayuda es de 30.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS23.723D"
+  },
+  {
+    "codigo_unico": "CCSEKUENS24.723D",
+    "nombre": "Proyectos tractores de especial interés",
+    "objetivo_resumido": "Promover proyectos tractores de inversión y empleo enmarcados en las temáticas definidas en la estrategia de especialización inteligente (S3) de Asturias.",
+    "beneficiarios": "Empresas del sector industrial y de servicios de apoyo industrial.",
+    "dotacion_economica": {
+      "2024": "500.000 € (ampliables en 1.000.000 €)",
+      "2025": "0 €",
+      "2026": "0 €",
+      "2027": "0 €"
+    },
+    "requisitos_resumen": "Ser empresa del sector industrial y de servicios de apoyo industrial. El importe máximo es de 300.000 € (mínimis).",
+    "_extracted_codigo_unico": "CCSEKUENS24.723D"
+  },
+  {
+    "codigo_unico": "CCSEKUENS25.723D",
+    "nombre": "Desarrollo y mejora de los espacios industriales del Principado de Asturias",
+    "objetivo_resumido": "Adecuar las características de la oferta de espacios industriales a las necesidades de la demanda y de las empresas en ellos instalados.",
+    "beneficiarios": "Asociaciones de polígonos y Ayuntamientos.",
+    "dotacion_economica": {
+      "2024": "2.800.000 €",
+      "2025": "1.400.000 €",
+      "2026": "2.800.000 €",
+      "2027": "2.800.000 €"
+    },
+    "requisitos_resumen": "Ser Asociación de polígono o Ayuntamiento. El importe máximo por ayuda es de 900.000 €.",
+    "_extracted_codigo_unico": "CCSEKUENS25.723D"
+  },
+  {
+    "codigo_unico": "CCSEKUENS26.723D",
+    "nombre": "Proyectos tractores de inversión para la diversificación",
+    "objetivo_resumido": "Incentivar la ejecución de proyectos de inversión para la diversificación, alineados con la transformación ecológica de la industria.",
+    "beneficiarios": "Empresas (Pymes y Grandes Empresas).",
+    "dotacion_economica": "Convocatorias plurianuales complejas, con importes totales que superan los 10M€ por convocatoria, distinguiendo entre Pymes y Grandes Empresas.",
+    "requisitos_resumen": "Ser Pyme o no pyme industrial y de servicios de apoyo industrial. El importe máximo está sujeto a los límites del reglamento de exención por categorías.",
+    "_extracted_codigo_unico": "CCSEKUENS26.723D"
+  },
+  {
+    "codigo_unico": "CCSEKUENS27.541A/722A",
+    "nombre": "Subvenciones con destino a cheques (innovación y mejora de la competitividad)",
+    "objetivo_resumido": "Incrementar la competitividad de las empresas a través de servicios de asesoramiento tecnológico y proyectos innovadores para adquirir conocimientos, tecnologías, diseño, certificación, soluciones TIC y desarrollo empresarial.",
+    "beneficiarios": "Pymes y autónomos.",
+    "dotacion_economica": {
+      "2024": "600.000 €",
+      "2025": "500.000 €",
+      "2026": "600.000 €",
+      "2027": "600.000 €"
+    },
+    "requisitos_resumen": "Ser Pyme o autónomo. El importe máximo por ayuda es de 7.500 €.",
+    "_extracted_codigo_unico": "CCSEKUENS27.541A/722A"
+  },
+  {
+    "codigo_unico": "CD01.521A",
+    "nombre": "Facilitar la adquisición de nuevos receptores SAT-TDT en Alta Definición 'HD'",
+    "objetivo_resumido": "Facilitar la adquisición de receptores SAT-TDT en Alta Definición (HD) para favorecer el acceso a la Televisión Digital a ciudadanos que no reciben la señal en condiciones óptimas vía terrestre.",
+    "beneficiarios": "Ciudadanos residentes en el Principado de Asturias que hayan adquirido nuevos receptores SAT-TDT en Alta Definición 'HD'.",
+    "dotacion_economica": {
+      "2025": "100.000 €"
+    },
+    "requisitos_resumen": "Haber adquirido un receptor SAT-TDT HD y residir en Asturias.",
+    "_extracted_codigo_unico": "CD01.521A"
+  },
+  {
+    "codigo_unico": "CD01.541A",
+    "nombre": "Puesta en marcha del nuevo modelo organizativo del Centro Tecnológico de referencia en Asturias",
+    "objetivo_resumido": "Establecer una planificación estratégica y un modelo de financiación plurianual para el Centro Tecnológico de referencia, respaldando sus actuaciones de I+D+i y su proyección internacional.",
+    "beneficiarios": "Centro Tecnológico de referencia en Asturias.",
+    "dotacion_economica": {
+      "2025": "2.000.000 €",
+      "2026": "3.000.000 €",
+      "2027": "4.000.000 €"
+    },
+    "requisitos_resumen": "Ser el Centro Tecnológico de referencia designado.",
+    "_extracted_codigo_unico": "CD01.541A"
+  },
+  {
+    "codigo_unico": "CD01.322D",
+    "nombre": "Facilitar el desarrollo de procedimientos arbitrales para solventar reclamaciones electorales a las elecciones sindicales",
+    "objetivo_resumido": "Hacer frente a las compensaciones económicas de los árbitros por los laudos dictados en materia electoral y en materia de inaplicación de convenios colectivos.",
+    "beneficiarios": "Árbitros designados por acuerdo unánime de las organizaciones sindicales más representativas.",
+    "dotacion_economica": {
+      "2024": "22.000 €",
+      "2025": "25.000 €",
+      "2026": "25.000 €",
+      "2027": "30.000 €"
+    },
+    "requisitos_resumen": "Ser designado como árbitro por acuerdo unánime de las organizaciones sindicales más representativas.",
+    "_extracted_codigo_unico": "CD01.322D"
+  },
+  {
+    "codigo_unico": "CD01.322L",
+    "nombre": "Bonificación de cuotas a los perceptores de la prestación por desempleo en su modalidad de pago único",
+    "objetivo_resumido": "Impulsar el autoempleo financiando el abono de las cuotas de la Seguridad Social a determinados perceptores de la prestación contributiva por desempleo en su modalidad de pago único.",
+    "beneficiarios": "Trabajadores autónomos.",
+    "dotacion_economica": {
+      "2024": "30.000 €",
+      "2025": "17.710,73 €",
+      "2026": "30.000 €",
+      "2027": "30.000 €"
+    },
+    "requisitos_resumen": "Ser perceptor de la prestación por desempleo en modalidad de pago único.",
+    "_extracted_codigo_unico": "CD01.322L"
+  },
+  {
+    "codigo_unico": "CD01.622C",
+    "nombre": "Dinamización e incentivación del consumo en los comercios minoristas a través de los bonos Comercio Asturias",
+    "objetivo_resumido": "Impulsar el comercio de proximidad y reactivar las ventas mediante el estímulo a la demanda a través de bonos de descuento para el consumo.",
+    "beneficiarios": "Personas físicas mayores de edad y residentes en el Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "2.000.000 €",
+      "2025": "3.000.000 €",
+      "2026": "3.000.000 €",
+      "2027": "3.000.000 €"
+    },
+    "requisitos_resumen": "Ser persona física mayor de edad y residente en Asturias y adquirir productos en los comercios adheridos al programa.",
+    "_extracted_codigo_unico": "CD01.622C"
+  },
+  {
+    "codigo_unico": "CD01.422D",
+    "nombre": "Fomentar la investigación científica en la Universidad de Oviedo (Programa plurianual de investigación sobre el cáncer)",
+    "objetivo_resumido": "Subvencionar a la Universidad de Oviedo por los gastos de investigación desarrollados dentro del programa plurianual de investigación sobre el cáncer (2025-2028).",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2025": "550.000 €",
+      "2026": "550.000 €",
+      "2027": "500.000 €"
+    },
+    "requisitos_resumen": "Ser la Universidad de Oviedo y desarrollar el programa de investigación acordado en el convenio.",
+    "_extracted_codigo_unico": "CD01.422D"
+  },
+  {
+    "codigo_unico": "CD02.422D",
+    "nombre": "Microcredenciales Universitarias (financiado por NextGenerationEU)",
+    "objetivo_resumido": "Impulsar una nueva oferta de formaciones breves, flexibles y modulares (microcredenciales) para la recualificación de la población adulta, orientadas a adquirir competencias concretas para el ámbito laboral.",
+    "beneficiarios": "Estudiantes adultos que busquen mejorar su participación laboral, desarrollo profesional y calidad de su empleo.",
+    "dotacion_economica": {
+      "2025": "699.381 €",
+      "2026": "275.390 €"
+    },
+    "requisitos_resumen": "Cumplir con los criterios de la Adenda del PRTR para el desarrollo de microcredenciales universitarias.",
+    "_extracted_codigo_unico": "CD02.422D"
+  },
+  {
+    "codigo_unico": "CD03.422D",
+    "nombre": "Subvenciones en materia de biodiversidad (financiación con Fondos MRR y propia)",
+    "objetivo_resumido": "Desarrollar soluciones basadas en la naturaleza para detener la crisis de la biodiversidad y permitir la mitigación y adaptación de los sistemas naturales al cambio climático.",
+    "beneficiarios": "Organismos Públicos de Investigación (Universidad de Oviedo y Consejo Superior de Investigaciones Científicas, M.P.AAI).",
+    "dotacion_economica": "Variable y plurianual, con múltiples partidas detalladas en el documento.",
+    "requisitos_resumen": "Ser uno de los Organismos Públicos de Investigación beneficiarios y cumplir los hitos y objetivos del Plan de Recuperación, Transformación y Resiliencia.",
+    "_extracted_codigo_unico": "CD03.422D"
+  },
+  {
+    "codigo_unico": "CD01.723B",
+    "nombre": "Apoyo a la reducción de emisiones del sector automóvil",
+    "objetivo_resumido": "Mejorar la seguridad y reducir las emisiones contaminantes de determinados parques de vehículos a través de la renovación e incentivación de la compra de vehículos más limpios.",
+    "beneficiarios": "Los beneficiarios finales serán los particulares.",
+    "dotacion_economica": {
+      "2024": "500.000 €",
+      "2025": "1.000.000 €",
+      "2026": "0 €",
+      "2027": "0 €"
+    },
+    "requisitos_resumen": "Se tramitará mediante convenio con una entidad colaboradora.",
+    "_extracted_codigo_unico": "CD01.723B"
+  },
+  {
+    "codigo_unico": "CD01.731A",
+    "nombre": "Programas de incentivos ligados a la movilidad eléctrica (Programa MOVES III) financiados por NextGenerationEU",
+    "objetivo_resumido": "Contribuir a la descarbonización del transporte impulsando la adquisición de vehículos eléctricos y el despliegue de infraestructuras de recarga.",
+    "beneficiarios": "Personas físicas (con o sin actividad económica), comunidades de propietarios, personas jurídicas, entidades locales y sector público institucional.",
+    "dotacion_economica": {
+      "2024": "397.200 €",
+      "2025": "397.200 €",
+      "2026": "0 €",
+      "2027": "0 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos establecidos en el Real Decreto 266/2021.",
+    "_extracted_codigo_unico": "CD01.731A"
+  },
+  {
+    "codigo_unico": "CD02.731A",
+    "nombre": "Instalaciones de autoconsumo con energía renovable en el sector servicios (Programa 1 del RD 477/2021)",
+    "objetivo_resumido": "Desplegar e integrar energías renovables y su almacenamiento en el sector servicios para contribuir a la descarbonización, cumpliendo objetivos del PNIEC y la Estrategia de Almacenamiento Energético.",
+    "beneficiarios": "Personas físicas, jurídicas y agrupaciones que realicen una actividad económica en los sectores G, H, I, J, K, L, M, N, O, P, Q, R o S del CNAE.",
+    "dotacion_economica": {
+      "2024": "35.000 €",
+      "2025": "2.517.000 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 477/2021.",
+    "_extracted_codigo_unico": "CD02.731A"
+  },
+  {
+    "codigo_unico": "CD03.731A",
+    "nombre": "Instalaciones de autoconsumo con energía renovable en otros sectores productivos (Programa 2 del RD 477/2021)",
+    "objetivo_resumido": "Desplegar e integrar energías renovables y su almacenamiento en sectores productivos (industria, agropecuario, etc.) para contribuir a la descarbonización.",
+    "beneficiarios": "Personas físicas, jurídicas y agrupaciones que realicen una actividad económica en los sectores A01 (excepto 017), B, C, D, E o F del CNAE, así como el sector público institucional y entidades sin ánimo de lucro.",
+    "dotacion_economica": {
+      "2024": "49.692,30 €",
+      "2025": "354.465,15 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 477/2021.",
+    "_extracted_codigo_unico": "CD03.731A"
+  },
+  {
+    "codigo_unico": "CD04.731A",
+    "nombre": "Incorporación de almacenamiento en instalaciones de autoconsumo ya existentes en sectores productivos (Programa 3 del RD 477/2021)",
+    "objetivo_resumido": "Desplegar el almacenamiento con fuentes de energía renovable en instalaciones de autoconsumo ya existentes en diversos sectores productivos para contribuir a la descarbonización.",
+    "beneficiarios": "Personas físicas, jurídicas y agrupaciones que realicen una actividad económica en los sectores productivos detallados en las bases, así como el sector público institucional y entidades sin ánimo de lucro.",
+    "dotacion_economica": {
+      "2024": "90.052 €",
+      "2025": "45.026 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 477/2021.",
+    "_extracted_codigo_unico": "CD04.731A"
+  },
+  {
+    "codigo_unico": "CD05.731A",
+    "nombre": "Instalaciones de autoconsumo con energía renovable en sector residencial, administraciones públicas y tercer sector (Programa 4 del RD 477/2021)",
+    "objetivo_resumido": "Desplegar e integrar energías renovables y su almacenamiento en el sector residencial, administraciones públicas y el tercer sector para contribuir a la descarbonización.",
+    "beneficiarios": "Personas físicas sin actividad económica, entidades locales, sector público institucional, personas jurídicas y entidades sin ánimo de lucro sin actividad económica, comunidades de propietarios y de energías.",
+    "dotacion_economica": {
+      "2024": "534.415,21 €",
+      "2025": "11.074.611,61 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 477/2021.",
+    "_extracted_codigo_unico": "CD05.731A"
+  },
+  {
+    "codigo_unico": "CD06.731A",
+    "nombre": "Incorporación de almacenamiento en instalaciones de autoconsumo ya existentes en sector residencial, AA.PP. y tercer sector (Programa 5 del RD 477/2021)",
+    "objetivo_resumido": "Desplegar el almacenamiento en instalaciones de autoconsumo ya existentes en el sector residencial, las administraciones públicas y el tercer sector.",
+    "beneficiarios": "Personas físicas sin actividad económica, entidades locales, sector público institucional, entidades sin ánimo de lucro sin actividad económica, comunidades de propietarios y de energías.",
+    "dotacion_economica": {
+      "2024": "12.278,12 €",
+      "2025": "620.775,04 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 477/2021.",
+    "_extracted_codigo_unico": "CD06.731A"
+  },
+  {
+    "codigo_unico": "CD07.731A",
+    "nombre": "Instalaciones de energías renovables térmicas en el sector residencial (Programa 6 del RD 477/2021)",
+    "objetivo_resumido": "Desplegar e integrar energías renovables térmicas en el sector residencial para contribuir a la descarbonización.",
+    "beneficiarios": "Personas físicas (con o sin actividad económica), comunidades de propietarios, entidades locales, sector público institucional y entidades sin ánimo de lucro que acrediten la puesta a disposición de viviendas sociales.",
+    "dotacion_economica": {
+      "2024": "245.569,41 €",
+      "2025": "1.082.079,70 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 477/2021.",
+    "_extracted_codigo_unico": "CD07.731A"
+  },
+  {
+    "codigo_unico": "CD08.731A",
+    "nombre": "Instalaciones de energías renovables térmicas en diferentes sectores de la economía (RD 1124/2021)",
+    "objetivo_resumido": "Desplegar e integrar energías renovables térmicas en diferentes sectores económicos (servicios, industria, sector agropecuario, etc.) para contribuir a la descarbonización.",
+    "beneficiarios": "Personas físicas, jurídicas, entidades locales y sector público institucional, y entidades u organizaciones sin ánimo de lucro (dependiendo si realizan o no actividad económica).",
+    "dotacion_economica": {
+      "2024": "14.000 €",
+      "2025": "557.000 €",
+      "2026": "7.000 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 1124/2021.",
+    "_extracted_codigo_unico": "CD08.731A"
+  },
+  {
+    "codigo_unico": "CD09.731A",
+    "nombre": "Subvención a la empresa distribuidora de gas para gasificación de nuevos núcleos y mejora de infraestructuras",
+    "objetivo_resumido": "Apoyar económicamente a la empresa distribuidora de gas para desarrollar infraestructuras de gas en nuevos núcleos de población y mejorar la seguridad y calidad del suministro en el suelo industrial.",
+    "beneficiarios": "Empresas distribuidoras de gas.",
+    "dotacion_economica": {
+      "2024": "150.000 €",
+      "2025": "150.000 €",
+      "2026": "150.000 €",
+      "2027": "150.000 €"
+    },
+    "requisitos_resumen": "La actuación se articula mediante Convenio de colaboración entre la Administración y la empresa distribuidora.",
+    "_extracted_codigo_unico": "CD09.731A"
+  },
+  {
+    "codigo_unico": "CD10.731A",
+    "nombre": "Actuaciones de eficiencia energética en PYME y gran empresa del sector industrial",
+    "objetivo_resumido": "Incentivar y promover actuaciones de mejora de la eficiencia energética en PYMEs y grandes empresas del sector industrial para reducir el consumo de energía y las emisiones de CO2.",
+    "beneficiarios": "PYMEs o grandes empresas del sector industrial (según CNAEs especificados) y empresas de servicios energéticos que actúen en nombre de estas.",
+    "dotacion_economica": {
+      "2024": "8.650.000 €",
+      "2025": "11.509.399 €",
+      "2026": "27.131.454 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 263/2019.",
+    "_extracted_codigo_unico": "CD10.731A"
+  },
+  {
+    "codigo_unico": "CD11.731A",
+    "nombre": "Programas de incentivos ligados a la movilidad eléctrica (Programa MOVES III) para el 2025",
+    "objetivo_resumido": "Contribuir a la descarbonización del transporte impulsando la adquisición de vehículos eléctricos y el despliegue de infraestructuras de recarga, como continuación del programa MOVES III.",
+    "beneficiarios": "Personas físicas (con o sin actividad económica), comunidades de propietarios, personas jurídicas, entidades locales y sector público institucional.",
+    "dotacion_economica": {
+      "2025": "302.275 €",
+      "2026": "7.697.725 €"
+    },
+    "requisitos_resumen": "Cumplir con los requisitos del Real Decreto 266/2021, según lo establecido por el nuevo Real Decreto-ley 3/2025.",
+    "_extracted_codigo_unico": "CD11.731A"
+  },
+  {
+    "codigo_unico": "CD12.731A",
+    "nombre": "Subvención al Ayuntamiento de Mieres para el proyecto 'Prolongación de la red de calefacción por distrito'",
+    "objetivo_resumido": "Apoyar económicamente al Ayuntamiento de Mieres en la ejecución de la prolongación de la red de calefacción por distrito (district heating) en el casco urbano.",
+    "beneficiarios": "Ayuntamiento de Mieres.",
+    "dotacion_economica": "Plurianual con un total superior a 6.5M € distribuidos en varias partidas entre 2024 y 2026.",
+    "requisitos_resumen": "La actuación se articula mediante Convenio de colaboración.",
+    "_extracted_codigo_unico": "CD12.731A"
+  },
+  {
+    "codigo_unico": "CD13.731A",
+    "nombre": "Subvención al Ayuntamiento de Siero para actuaciones de ahorro y eficiencia energética y de energías renovables en edificios",
+    "objetivo_resumido": "Incentivar en el municipio de Siero la realización de actuaciones de ahorro y eficiencia energética y de energías renovables en edificios para reducir el consumo de energía final y las emisiones.",
+    "beneficiarios": "Ayuntamiento de Siero.",
+    "dotacion_economica": {
+      "2024": "4.744.807,05 €"
+    },
+    "requisitos_resumen": "Comunicación y adjudicación, previa solicitud y verificación de requisitos exigibles.",
+    "_extracted_codigo_unico": "CD13.731A"
+  },
+  {
+    "codigo_unico": "CD01.322K",
+    "nombre": "Fomentar la integración de la cultura preventiva laboral. Cátedra Asturias Prevención",
+    "objetivo_resumido": "Integrar la cultura preventiva en todos los niveles educativos, desarrollar información e investigación en materia preventiva y colaborar con la Universidad de Oviedo en el funcionamiento de la Cátedra Asturias Prevención.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "50.000 €",
+      "2025": "50.000 €",
+      "2026": "50.000 €",
+      "2027": "50.000 €"
+    },
+    "requisitos_resumen": "Se abona con anterioridad a la justificación y se debe presentar justificación económica y memoria de actividades.",
+    "_extracted_codigo_unico": "CD01.322K"
+  },
+  {
+    "codigo_unico": "CD01.322A",
+    "nombre": "Incentivar la contratación indefinida de las personas con discapacidad",
+    "objetivo_resumido": "Mejorar la inclusión en el mercado laboral de personas con discapacidad, incentivando su contratación indefinida o la transformación de contratos temporales en indefinidos.",
+    "beneficiarios": "Empresas con centros de trabajo en Asturias, no dependientes ni vinculadas a administraciones públicas.",
+    "dotacion_economica": {
+      "2024": "700.000 €",
+      "2025": "700.000 €",
+      "2026": "700.000 €",
+      "2027": "700.000 €"
+    },
+    "requisitos_resumen": "Realizar una contratación indefinida o transformación a indefinido de una persona con discapacidad, conforme al RD 1451/1983.",
+    "_extracted_codigo_unico": "CD01.322A"
+  },
+  {
+    "codigo_unico": "CD02.322A",
+    "nombre": "Facilitar la movilidad geográfica de las mujeres víctimas de violencia de género",
+    "objetivo_resumido": "Compensar económicamente a mujeres víctimas de violencia de género que tengan que cambiar su domicilio para acceder a un contrato de trabajo.",
+    "beneficiarios": "Mujeres víctimas de violencia de género que hayan tenido que cambiar su domicilio por acceder a un contrato de trabajo.",
+    "dotacion_economica": {
+      "2024": "70.000 €",
+      "2025": "65.000 €",
+      "2026": "70.000 €",
+      "2027": "70.000 €"
+    },
+    "requisitos_resumen": "Acreditar el cambio de domicilio.",
+    "_extracted_codigo_unico": "CD02.322A"
+  },
+  {
+    "codigo_unico": "CD03.322A",
+    "nombre": "Plan de Capacitación en el marco del Programa Integral de Cualificación y Empleo",
+    "objetivo_resumido": "Canalizar ayuda financiera para que las Cámaras de Comercio desarrollen el Plan de Capacitación del Programa PICE, dirigido a la población del Sistema de Garantía Juvenil, para mejorar su integración laboral.",
+    "beneficiarios": "Cámaras Oficiales de Comercio Industria Servicios y Navegación de Avilés, Gijón y Oviedo.",
+    "dotacion_economica": {
+      "2024": "180.000 €",
+      "2025": "150.000 €"
+    },
+    "requisitos_resumen": "Desarrollar las acciones del programa conforme al convenio.",
+    "_extracted_codigo_unico": "CD03.322A"
+  },
+  {
+    "codigo_unico": "CD04.322A",
+    "nombre": "Programa anual de trabajo 2025 del Centro de Orientación, Emprendimiento, Acompañamiento e Innovación para el Empleo (COE)",
+    "objetivo_resumido": "Impulsar, en colaboración con las Cámaras de Comercio, iniciativas emprendedoras en el ámbito rural.",
+    "beneficiarios": "Cámaras Oficiales de Comercio Industria Servicios y Navegación, y las personas desempleadas residentes en entornos rurales como destinatarias últimas.",
+    "dotacion_economica": {
+      "2025": "100.000 €"
+    },
+    "requisitos_resumen": "La actuación se articula mediante Convenio.",
+    "_extracted_codigo_unico": "CD04.322A"
+  },
+  {
+    "codigo_unico": "CD05.322A",
+    "nombre": "Programa anual de trabajo 2025 del COE - Convenio FADE (PIMMA)",
+    "objetivo_resumido": "Desarrollar actuaciones para la incorporación de la mujer en el mercado laboral, principalmente en sectores donde esté subrepresentada (PIMMA).",
+    "beneficiarios": "La Federación Asturiana de Empresarios (FADE) y las mujeres demandantes de empleo como destinatarias últimas.",
+    "dotacion_economica": {
+      "2025": "50.000 €"
+    },
+    "requisitos_resumen": "La actuación se articula mediante Convenio.",
+    "_extracted_codigo_unico": "CD05.322A"
+  },
+  {
+    "codigo_unico": "CD01.322J",
+    "nombre": "Becas y ayudas al alumnado desempleado partícipe en acciones de formación para el empleo",
+    "objetivo_resumido": "Subvencionar los gastos de transporte, manutención, alojamiento, conciliación, y ayudas por discapacidad o a víctimas de violencia de género del alumnado desempleado en acciones formativas.",
+    "beneficiarios": "Alumnado desempleado participante en acciones de formación para el empleo.",
+    "dotacion_economica": {
+      "2024": "2.301.000 €",
+      "2025": "1.500.000 €",
+      "2026": "1.600.000 €",
+      "2027": "1.600.000 €"
+    },
+    "requisitos_resumen": "Ser alumno desempleado en una acción formativa subvencionada.",
+    "_extracted_codigo_unico": "CD01.322J"
+  },
+  {
+    "codigo_unico": "CD02.322J",
+    "nombre": "Prácticas no laborales en empresas para jóvenes titulados y programas de primera experiencia profesional",
+    "objetivo_resumido": "Proporcionar a jóvenes titulados prácticas adecuadas a su formación, que pueden culminar con una contratación laboral, financiando las tutorías.",
+    "beneficiarios": "Empresas y entidades como beneficiarios, y jóvenes demandantes de empleo como destinatarios últimos.",
+    "dotacion_economica": {
+      "2024": "200.000 €",
+      "2025": "260.000 €",
+      "2026": "260.000 €",
+      "2027": "260.000 €"
+    },
+    "requisitos_resumen": "Suscripción de un convenio previo entre el SEPEPA y la empresa para la realización de las prácticas.",
+    "_extracted_codigo_unico": "CD02.322J"
+  },
+  {
+    "codigo_unico": "CD03.322J",
+    "nombre": "Compensación de gastos a empresas por formación y apoyo en la modalidad de formación profesional dual",
+    "objetivo_resumido": "Subvencionar a las empresas receptoras de alumnado en la modalidad de FP Dual los gastos derivados de las funciones de formación y apoyo al proceso de aprendizaje en el centro de trabajo.",
+    "beneficiarios": "Empresas, grupos empresariales y entidades (con o sin ánimo de lucro) que hayan suscrito convenios con la Administración para ser receptoras de alumnado en FP Dual.",
+    "dotacion_economica": {
+      "2024": "400.000 €",
+      "2025": "600.000 €"
+    },
+    "requisitos_resumen": "Haber suscrito un convenio con la administración educativa para participar en el programa de FP Dual. Importe máximo: 2400€/alumno.",
+    "_extracted_codigo_unico": "CD03.322J"
+  },
+  {
+    "codigo_unico": "CD04.322J",
+    "nombre": "Ayudas a empresas para la ejecución de proyectos formativos a la carta con compromiso de contratación",
+    "objetivo_resumido": "Favorecer la formación de trabajadores desempleados mediante proyectos formativos 'a la carta' de las empresas, que se comprometen a contratar al menos al 60% de los participantes.",
+    "beneficiarios": "Empresas, agrupaciones de empresas, consorcios, organismos y entidades sectoriales como beneficiarios, y demandantes de empleo como destinatarios últimos.",
+    "dotacion_economica": {
+      "2024": "250.000 €",
+      "2025": "450.000 €",
+      "2026": "450.000 €",
+      "2027": "450.000 €"
+    },
+    "requisitos_resumen": "Presentar un proyecto formativo y comprometerse a la contratación de al menos el 60% del alumnado. Importe máximo: 35.955€/proyecto.",
+    "_extracted_codigo_unico": "CD04.322J"
+  },
+  {
+    "codigo_unico": "CDSEKUENS01.723D",
+    "nombre": "Proyectos a desarrollar con el apoyo de los fondos mineros",
+    "objetivo_resumido": "Financiar la ejecución de obras en polígonos industriales de las comarcas mineras para mejorar sus infraestructuras (redes de servicios, contraincendios, aparcamientos, etc.).",
+    "beneficiarios": "Ayuntamiento de Langreo, Ayuntamiento de Mieres, y Ayuntamiento de San Martín del Rey Aurelio (SMRA).",
+    "dotacion_economica": {
+      "2024": "136.297,80 €",
+      "2025": "1.011.190,00 €"
+    },
+    "requisitos_resumen": "La subvención se aprueba en Consejo de Gobierno.",
+    "_extracted_codigo_unico": "CDSEKUENS01.723D"
+  },
+  {
+    "codigo_unico": "CDSEKUENS02.723D",
+    "nombre": "Urbanización del área industrial de Villallana, Lena",
+    "objetivo_resumido": "Impulsar económicamente las comarcas mineras mediante la financiación de la urbanización del área industrial de Villallana (Lena).",
+    "beneficiarios": "Ayuntamiento de Lena.",
+    "dotacion_economica": {
+      "2024": "508.514,51 €",
+      "2025": "1.269.103,00 €"
+    },
+    "requisitos_resumen": "La subvención se aprueba en Consejo de Gobierno.",
+    "_extracted_codigo_unico": "CDSEKUENS02.723D"
+  },
+  {
+    "codigo_unico": "CDN01.521A",
+    "nombre": "Subvención nominativa a la Federación Asturiana de Concejos para la creación de la red de concejos con ciencia y dinamización tecnológica",
+    "objetivo_resumido": "Facilitar la transformación digital de las Entidades Locales, promoviendo la coordinación entre los servicios de dinamización tecnológica y constituyendo una Red de Concejos de Ciencia.",
+    "beneficiarios": "Federación Asturiana de Concejos.",
+    "dotacion_economica": {
+      "2024": "100.000 €",
+      "2025": "100.000 €",
+      "2026": "100.000 €",
+      "2027": "100.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN01.521A"
+  },
+  {
+    "codigo_unico": "CDSEKUENS03.541A",
+    "nombre": "Financiar los gastos de impulso de la 'alimentación del futuro' en Asturias",
+    "objetivo_resumido": "Proveer a la asociación industrial con recursos para impulsar la 'alimentación del futuro' en Asturias, financiando los gastos de la persona encargada de desarrollar el proyecto y sus objetivos (agrotech, bioprocesos, alimentación saludable).",
+    "beneficiarios": "Asociación Centro de Innovación para la Competitividad de la Industria Alimentaria Asturiana.",
+    "dotacion_economica": {
+      "2025": "56.000 €"
+    },
+    "requisitos_resumen": "Se concede directamente para los fines establecidos.",
+    "_extracted_codigo_unico": "CDSEKUENS03.541A"
+  },
+  {
+    "codigo_unico": "CDSEKUENS04.541A",
+    "nombre": "Financiar una Cátedra de tecnologías habilitantes e innovación",
+    "objetivo_resumido": "Financiar una Cátedra para estudiar el impacto económico y social de la I+D+i, fomentando el debate académico sobre el papel de la ciencia y la innovación en el crecimiento de los territorios.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2025": "70.000 €",
+      "2026": "70.000 €"
+    },
+    "requisitos_resumen": "Se concede directamente para los fines establecidos.",
+    "_extracted_codigo_unico": "CDSEKUENS04.541A"
+  },
+  {
+    "codigo_unico": "CDSEKUENS05.541A",
+    "nombre": "Financiación de proyectos partenariados en convocatorias internacionales",
+    "objetivo_resumido": "Fomentar la participación de empresas y organizaciones de investigación asturianas en proyectos de I+D en cooperación internacional, concediendo la ayuda una vez los proyectos son seleccionados en las convocatorias internacionales.",
+    "beneficiarios": "Empresas de sector industrial, salud, agro, energía y de servicios de apoyo, y organizaciones públicas y privadas de investigación asturianas.",
+    "dotacion_economica": {
+      "2024": "750.000 €",
+      "2025": "750.000 €",
+      "2026": "750.000 €",
+      "2027": "750.000 €"
+    },
+    "requisitos_resumen": "Que el proyecto en el que participa la entidad asturiana sea seleccionado en una de las convocatorias internacionales (ERA-NET, etc.) en las que participa SEKUENS.",
+    "_extracted_codigo_unico": "CDSEKUENS05.541A"
+  },
+  {
+    "codigo_unico": "CDN01.541A",
+    "nombre": "Fomentar la actividad investigadora de la Fundación CTIC",
+    "objetivo_resumido": "Contribuir al mantenimiento y mejora de la actividad de I+D+i de la Fundación CTIC (Centro Tecnológico de la Información y la Comunicación), financiando sus costes de personal y corrientes.",
+    "beneficiarios": "Fundación CTIC.",
+    "dotacion_economica": {
+      "2024": "100.000 €",
+      "2025": "100.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN01.541A"
+  },
+  {
+    "codigo_unico": "CDN02.541A",
+    "nombre": "Fomentar la actividad investigadora de la Fundación IDONIAL",
+    "objetivo_resumido": "Contribuir al mantenimiento y mejora de la actividad de I+D+i de la Fundación IDONIAL, financiando sus costes de personal y corrientes.",
+    "beneficiarios": "Fundación IDONIAL.",
+    "dotacion_economica": {
+      "2024": "400.000 €",
+      "2025": "100.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN02.541A"
+  },
+  {
+    "codigo_unico": "CDN03.541A",
+    "nombre": "Fomentar la actividad investigadora de la Fundación para la Investigación Biosanitaria en Asturias (FINBA)",
+    "objetivo_resumido": "Contribuir al mantenimiento y mejora de la actividad de I+D+i que se desarrolla en FINBA, financiando sus costes de funcionamiento.",
+    "beneficiarios": "Fundación para la Investigación Biosanitaria en Asturias (FINBA).",
+    "dotacion_economica": {
+      "2024": "700.000 €",
+      "2025": "700.000 €",
+      "2026": "700.000 €",
+      "2027": "700.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN03.541A"
+  },
+  {
+    "codigo_unico": "CDN04.541A",
+    "nombre": "Fomentar la actividad de apoyo a las empresas en materia de innovación del Centro Europeo de Empresas e Innovación (CEEI)",
+    "objetivo_resumido": "Contribuir al mantenimiento del CEEI, financiando sus costes de personal y corrientes.",
+    "beneficiarios": "Centro Europeo de Empresas e Innovación (CEEI).",
+    "dotacion_economica": {
+      "2024": "975.000 €",
+      "2025": "1.100.000 €",
+      "2026": "1.100.000 €",
+      "2027": "1.100.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN04.541A"
+  },
+  {
+    "codigo_unico": "CDN05.541A",
+    "nombre": "Contribuir a los gastos de actividad de la Fundación Margarita Salas",
+    "objetivo_resumido": "Apoyar la participación del Principado de Asturias en el Patronato de la Fundación y colaborar en el avance de sus actividades de I+D+i.",
+    "beneficiarios": "Fundación Margarita Salas.",
+    "dotacion_economica": {
+      "2024": "25.000 €",
+      "2025": "50.000 €",
+      "2026": "50.000 €",
+      "2027": "50.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN05.541A"
+  },
+  {
+    "codigo_unico": "CDN06.541A",
+    "nombre": "Contribuir a los gastos de la Academia de Ciencia e Ingeniería",
+    "objetivo_resumido": "Apoyar la participación del Principado de Asturias en la Academia Asturiana de Ciencia e Ingeniería, contribuyendo a sus gastos de actividad.",
+    "beneficiarios": "Academia Asturiana de Ciencia e Ingeniería.",
+    "dotacion_economica": {
+      "2024": "6.000 €",
+      "2025": "6.000 €",
+      "2026": "6.000 €",
+      "2027": "6.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN06.541A"
+  },
+  {
+    "codigo_unico": "CDN07.541A",
+    "nombre": "Financiar los costes de inversión de ASINCAR de sus actuaciones de I+D+i",
+    "objetivo_resumido": "Fomentar el incremento y consolidación de la actividad investigadora de la Asociación de Industrias Cárnicas del Principado de Asturias (ASINCAR), financiando sus costes de inversión.",
+    "beneficiarios": "Asociación de Industrias Cárnicas del Principado de Asturias (ASINCAR).",
+    "dotacion_economica": {
+      "2024": "100.000 €",
+      "2025": "100.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN07.541A"
+  },
+  {
+    "codigo_unico": "CDN08.541A",
+    "nombre": "Reactivar la Red Empresarial de Innovación desarrollada por la FADE",
+    "objetivo_resumido": "Reactivar la Red Empresarial de Innovación de FADE para dinamizar el sistema asturiano de innovación, apoyando al tejido empresarial, potenciando las capacidades de la PYME y favoreciendo la colaboración.",
+    "beneficiarios": "Fundación Asturiana de Empresarios (FADE).",
+    "dotacion_economica": {
+      "2025": "100.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN08.541A"
+  },
+  {
+    "codigo_unico": "CDN01.322D",
+    "nombre": "Subvención nominativa a la Federación Asturiana de Empresarios (FADE) por su participación y representación institucional",
+    "objetivo_resumido": "Compensar económicamente a FADE por su participación y representación institucional en diversos órganos de la Administración, como agente social más representativo, para colaborar al normal desarrollo de sus actividades.",
+    "beneficiarios": "FADE.",
+    "dotacion_economica": {
+      "2024": "495.000 €",
+      "2025": "540.000 €",
+      "2026": "540.000 €",
+      "2027": "540.000 €"
+    },
+    "requisitos_resumen": "Concesión en el primer trimestre del año.",
+    "_extracted_codigo_unico": "CDN01.322D"
+  },
+  {
+    "codigo_unico": "CDN02.322D",
+    "nombre": "Subvención nominativa al sindicato Comisiones Obreras (CCOO) por su participación y representación institucional",
+    "objetivo_resumido": "Compensar económicamente a CCOO por su participación y representación institucional en diversos órganos de la Administración, para colaborar al normal desarrollo de sus actividades y fomentar un clima social fluido.",
+    "beneficiarios": "Sindicato CCOO.",
+    "dotacion_economica": {
+      "2024": "495.000 €",
+      "2025": "540.000 €",
+      "2026": "540.000 €",
+      "2027": "540.000 €"
+    },
+    "requisitos_resumen": "Concesión en el primer trimestre del año.",
+    "_extracted_codigo_unico": "CDN02.322D"
+  },
+  {
+    "codigo_unico": "CDN03.322D",
+    "nombre": "Subvención nominativa al sindicato Unión General de Trabajadores (UGT) por su participación y representación institucional",
+    "objetivo_resumido": "Compensar económicamente a UGT por su participación y representación institucional en diversos órganos de la Administración, para colaborar al normal desarrollo de sus actividades y fomentar un clima social fluido.",
+    "beneficiarios": "Sindicato UGT.",
+    "dotacion_economica": {
+      "2024": "495.000 €",
+      "2025": "540.000 €",
+      "2026": "540.000 €",
+      "2027": "540.000 €"
+    },
+    "requisitos_resumen": "Concesión en el primer trimestre del año.",
+    "_extracted_codigo_unico": "CDN03.322D"
+  },
+  {
+    "codigo_unico": "CDN01.322L",
+    "nombre": "Fomento de la cultura emprendedora en la Universidad de Oviedo",
+    "objetivo_resumido": "Financiar actuaciones vinculadas al fomento de la cultura emprendedora, la creación de nuevas empresas y estudios relacionados en el ámbito de la Universidad de Oviedo.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "15.000 €",
+      "2025": "15.000 €",
+      "2026": "15.000 €",
+      "2027": "15.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN01.322L"
+  },
+  {
+    "codigo_unico": "CDN02.322L",
+    "nombre": "Subvención nominativa a la Asociación de Centros de Empresa Públicos del Principado de Asturias (ACEPPA) para gastos de funcionamiento",
+    "objetivo_resumido": "Apoyar económicamente el funcionamiento de ACEPPA y de los Centros de Empresas que conforman la red, para desarrollar iniciativas que mejoren la competitividad del tejido empresarial.",
+    "beneficiarios": "Centros de Empresas Públicos del Principado de Asturias.",
+    "dotacion_economica": {
+      "2024": "140.000 €",
+      "2025": "300.000 €",
+      "2026": "300.000 €",
+      "2027": "300.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN02.322L"
+  },
+  {
+    "codigo_unico": "CDN03.322L",
+    "nombre": "Subvención nominativa a la Asociación Asturias Emprend@, para el proyecto Clinic Joven Emprend@",
+    "objetivo_resumido": "Financiar el proyecto Clinic Joven Emprend@, compensando los costes directos e indirectos derivados de su ejecución.",
+    "beneficiarios": "Asociación Asturias Emprend@.",
+    "dotacion_economica": {
+      "2024": "15.000 €",
+      "2025": "15.000 €",
+      "2026": "15.000 €",
+      "2027": "15.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN03.322L"
+  },
+  {
+    "codigo_unico": "CDN04.322L",
+    "nombre": "Subvención nominativa a Agrupación de Sociedades Asturianas de Trabajo Asociado y Economía Social (ASATA): Proyectos POISES",
+    "objetivo_resumido": "Sufragar la parte no cofinanciada de proyectos del Programa Operativo de Inclusión Social y Economía Social (POISES) para fortalecer la Economía Social y la integración laboral.",
+    "beneficiarios": "Agrupación de Sociedades Asturianas de Trabajo Asociado y Economía Social (ASATA).",
+    "dotacion_economica": {
+      "2024": "30.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN04.322L"
+  },
+  {
+    "codigo_unico": "CDN05.322L",
+    "nombre": "Subvención nominativa a la Cámara de Comercio de Oviedo para Programa de creación de empresas FSE",
+    "objetivo_resumido": "Actuar como instrumento eficaz para la creación y consolidación de empresas mediante acciones de sensibilización, información, asesoramiento y orientación a emprendedores.",
+    "beneficiarios": "Cámara de Comercio de Oviedo.",
+    "dotacion_economica": {
+      "2024": "40.000 €",
+      "2025": "40.000 €",
+      "2026": "40.000 €",
+      "2027": "40.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN05.322L"
+  },
+  {
+    "codigo_unico": "CDN06.322L",
+    "nombre": "Subvención nominativa a la Cámara de Comercio de Avilés para Programa de creación de empresas FSE",
+    "objetivo_resumido": "Actuar como instrumento eficaz para la creación y consolidación de empresas.",
+    "beneficiarios": "Cámara de Comercio de Avilés.",
+    "dotacion_economica": {
+      "2024": "20.000 €",
+      "2025": "20.000 €",
+      "2026": "20.000 €",
+      "2027": "20.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN06.322L"
+  },
+  {
+    "codigo_unico": "CDN07.322L",
+    "nombre": "Subvención nominativa a la Cámara de Comercio de Gijón para Programa de creación de empresas FSE",
+    "objetivo_resumido": "Actuar como instrumento eficaz para la creación y consolidación de empresas.",
+    "beneficiarios": "Cámara de Comercio de Gijón.",
+    "dotacion_economica": {
+      "2024": "40.000 €",
+      "2025": "40.000 €",
+      "2026": "40.000 €",
+      "2027": "40.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN07.322L"
+  },
+  {
+    "codigo_unico": "CDN08.322L",
+    "nombre": "Subvención nominativa a ASATA: Proyectos FSE",
+    "objetivo_resumido": "Mejorar la competitividad de las entidades de economía social y la integración laboral de grupos vulnerables, sufragando la parte no cofinanciada de proyectos FSE.",
+    "beneficiarios": "Agrupación de Sociedades Asturianas de Trabajo Asociado y Economía Social (ASATA).",
+    "dotacion_economica": {
+      "2025": "30.000 €",
+      "2026": "30.000 €",
+      "2027": "30.000 €"
+    },
+    "requisitos_resumen": "Solicitud del beneficiario interesando la concesión y abono anticipado.",
+    "_extracted_codigo_unico": "CDN08.322L"
+  },
+  {
+    "codigo_unico": "CDN01.622C",
+    "nombre": "Subvención nominativa al Ayuntamiento de Oviedo para la Feria de Artesanía de Navidad",
+    "objetivo_resumido": "Contribuir a financiar los costes de organización y celebración de la Feria de Artesanía de Navidad en la Plaza de la Catedral de Oviedo.",
+    "beneficiarios": "Ayuntamiento de Oviedo.",
+    "dotacion_economica": {
+      "2024": "30.000 €",
+      "2025": "30.000 €",
+      "2026": "30.000 €",
+      "2027": "30.000 €"
+    },
+    "requisitos_resumen": "Se aprueba mediante resolución de concesión en el primer semestre.",
+    "_extracted_codigo_unico": "CDN01.622C"
+  },
+  {
+    "codigo_unico": "CDN02.622C",
+    "nombre": "Subvención nominativa al Ayuntamiento de Taramundi para el proyecto 'Diseño marco navaja 4.0'",
+    "objetivo_resumido": "Crear un diseño marco de la navaja de Taramundi, investigando modelos tradicionales e incorporando nuevas tecnologías y materiales sostenibles.",
+    "beneficiarios": "Ayuntamiento de Taramundi.",
+    "dotacion_economica": {
+      "2025": "15.000 €"
+    },
+    "requisitos_resumen": "Se aprueba mediante convocatoria en el primer semestre.",
+    "_extracted_codigo_unico": "CDN02.622C"
+  },
+  {
+    "codigo_unico": "CDN01.722A",
+    "nombre": "Subvención nominativa a Fundación INCYDE. Plan consolidación empresarial",
+    "objetivo_resumido": "Apoyar la consolidación de empresas y el autoempleo mediante el desarrollo de habilidades profesionales y sociales, cofinanciando acciones formativas.",
+    "beneficiarios": "FUNDACION INCYDE.",
+    "dotacion_economica": {
+      "2025": "104.227 €"
+    },
+    "requisitos_resumen": "Pendiente de solicitud del beneficiario.",
+    "_extracted_codigo_unico": "CDN01.722A"
+  },
+  {
+    "codigo_unico": "CDN01.422D",
+    "nombre": "Financiar el desarrollo del Practicum del Máster de Formación del Profesorado de la UNED",
+    "objetivo_resumido": "Apoyar el desarrollo del Practicum del Máster Universitario de Formación del Profesorado de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional de la UNED.",
+    "beneficiarios": "Centro Asociado a la Universidad Nacional de Educación a Distancia en Asturias.",
+    "dotacion_economica": {
+      "2024": "6.000 €",
+      "2025": "6.000 €",
+      "2026": "6.000 €",
+      "2027": "6.000 €"
+    },
+    "requisitos_resumen": "Solicitud y justificación por parte del beneficiario.",
+    "_extracted_codigo_unico": "CDN01.422D"
+  },
+  {
+    "codigo_unico": "CDN02.422D",
+    "nombre": "Financiar el traslado de la Escuela de Ingeniería de Minas, Energía y Materiales de Oviedo a la Escuela Politécnica de Mieres",
+    "objetivo_resumido": "Financiar los gastos corrientes derivados de la supresión de la EIMEM y el traslado de equipamiento a la Escuela Politécnica de Mieres (EPM).",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "125.000 €",
+      "2025": "117.103 €",
+      "2026": "100.000 €",
+      "2027": "0 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN02.422D"
+  },
+  {
+    "codigo_unico": "CDN03.422D",
+    "nombre": "Cofinanciación de las ayudas a estudiantes en situaciones económicas de urgente necesidad",
+    "objetivo_resumido": "Garantizar la permanencia de los estudiantes en los estudios universitarios subvencionando el importe de las ayudas concedidas a personas beneficiarias con dificultades económicas urgentes.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "20.000 €",
+      "2025": "20.000 €",
+      "2026": "20.000 €",
+      "2027": "20.000 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN03.422D"
+  },
+  {
+    "codigo_unico": "CDN04.422D",
+    "nombre": "Compensación por la exención total de tasas y precios públicos a los estudiantes con discapacidad",
+    "objetivo_resumido": "Compensar a la Universidad de Oviedo por los ingresos dejados de percibir por la exención total de tasas y precios públicos a estudiantes con discapacidad igual o superior al 33%.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "245.000 €",
+      "2025": "215.000 €",
+      "2026": "245.000 €",
+      "2027": "245.000 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN04.422D"
+  },
+  {
+    "codigo_unico": "CDN05.422D",
+    "nombre": "Financiar el desarrollo del Practicum de su Máster de Formación del Profesorado de Educación Secundaria",
+    "objetivo_resumido": "Subvencionar a la Universidad de Oviedo para el desarrollo del Practicum del Máster Universitario de Formación del Profesorado de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "40.000 €",
+      "2025": "40.000 €",
+      "2026": "40.000 €",
+      "2027": "40.000 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN05.422D"
+  },
+  {
+    "codigo_unico": "CDN06.422D",
+    "nombre": "Compensación por exención de precios públicos por servicios académicos para estudios de Máster Universitario",
+    "objetivo_resumido": "Compensar a la Universidad de Oviedo por la exención de precios públicos para estudios de Máster, cuyo importe no ha sido compensado totalmente por el Ministerio.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "33.493 €",
+      "2025": "3.493 €",
+      "2026": "3.493 €",
+      "2027": "3.493 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN06.422D"
+  },
+  {
+    "codigo_unico": "CDN07.422D",
+    "nombre": "Premio Mario de Miguel al mejor trabajo fin de máster universitario en Educación",
+    "objetivo_resumido": "Contribuir a la difusión de la obra ganadora del Premio Mario de Miguel al mejor trabajo fin de máster en Educación.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "2.000 €",
+      "2025": "2.000 €",
+      "2026": "2.000 €",
+      "2027": "2.000 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN07.422D"
+  },
+  {
+    "codigo_unico": "CDN08.422D",
+    "nombre": "Cofinanciación de las ayudas Ramón y Cajal",
+    "objetivo_resumido": "Cofinanciar a la Universidad de Oviedo por los gastos de personal e inversiones derivados de los contratos del Subprograma Ramón y Cajal.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "137.600 €",
+      "2025": "137.600 €",
+      "2026": "137.600 €",
+      "2027": "137.600 €"
+    },
+    "requisitos_resumen": "Justificación de la realización de los contratos.",
+    "_extracted_codigo_unico": "CDN08.422D"
+  },
+  {
+    "codigo_unico": "CDN09.422D",
+    "nombre": "Financiar actividades de investigación y divulgación (gastos de capital)",
+    "objetivo_resumido": "Subvencionar gastos de capital para las actividades de investigación y divulgación de la Universidad de Oviedo, para fortalecer su labor en centros de divulgación.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "15.000 €",
+      "2025": "15.000 €",
+      "2026": "15.000 €",
+      "2027": "15.000 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN09.422D"
+  },
+  {
+    "codigo_unico": "CDN10.422D",
+    "nombre": "Financiar la implantación del Grado en Ciencias de la Actividad Física y del Deporte por la Universidad de Oviedo",
+    "objetivo_resumido": "Realizar la tramitación administrativa y presupuestaria de los créditos para gastos de capital del nuevo Grado.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "273.000 €",
+      "2025": "308.400 €",
+      "2026": "177.150 €",
+      "2027": "93.500 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN10.422D"
+  },
+  {
+    "codigo_unico": "CDN11.422D",
+    "nombre": "Financiar el traslado de la Escuela de Ingeniería de Minas, Energía y Materiales de Oviedo (gastos de capital)",
+    "objetivo_resumido": "Financiar los gastos de capital derivados del proyecto y obra de adecuación de espacios para el traslado de titulaciones de la EIMEM a la EPM.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "200.000 €",
+      "2025": "495.000 €",
+      "2026": "185.000 €",
+      "2027": "0 €"
+    },
+    "requisitos_resumen": "Justificación previa del gasto.",
+    "_extracted_codigo_unico": "CDN11.422D"
+  },
+  {
+    "codigo_unico": "CDN12.422D",
+    "nombre": "Financiar la contratación de personal de apoyo a la línea de Microcredenciales",
+    "objetivo_resumido": "Financiar los gastos corrientes de la contratación de personal de apoyo para el impulso y gestión de la nueva oferta de microcredenciales universitarias.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2025": "46.511 €",
+      "2026": "23.255,50 €"
+    },
+    "requisitos_resumen": "Justificación de los gastos.",
+    "_extracted_codigo_unico": "CDN12.422D"
+  },
+  {
+    "codigo_unico": "CDN01.723B",
+    "nombre": "Subvención nominativa a la Universidad de Oviedo para el laboratorio de metales preciosos",
+    "objetivo_resumido": "Apoyar económicamente el funcionamiento del Laboratorio de Metales Preciosos de la Escuela de Minas de la Universidad de Oviedo, designado como laboratorio oficial de contraste.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2024": "2.400 €",
+      "2025": "2.400 €",
+      "2026": "2.400 €",
+      "2027": "2.400 €"
+    },
+    "requisitos_resumen": "Presentar solicitud de pago anticipado y justificar la realización de los trabajos anuales.",
+    "_extracted_codigo_unico": "CDN01.723B"
+  },
+  {
+    "codigo_unico": "CDN02.723B",
+    "nombre": "Subvención nominativa a la Fundación Idonial relacionada con reclamaciones en materia de metrología",
+    "objetivo_resumido": "Compensar los costes de la verificación (a petición de parte) de contadores eléctricos, de gas y de agua, defendiendo los intereses de los usuarios.",
+    "beneficiarios": "IDONIAL.",
+    "dotacion_economica": {
+      "2024": "10.000 €",
+      "2025": "10.000 €",
+      "2026": "10.000 €",
+      "2027": "10.000 €"
+    },
+    "requisitos_resumen": "Actuar como entidad colaboradora del Principado para realizar los ensayos y emitir los informes técnicos.",
+    "_extracted_codigo_unico": "CDN02.723B"
+  },
+  {
+    "codigo_unico": "CDN03.723B",
+    "nombre": "Subvención nominativa a Asociación de organismos de control para actuaciones relacionadas con la inspección (ASOCAS)",
+    "objetivo_resumido": "Incentivar el cumplimiento de la reglamentación de seguridad industrial, promoviendo la realización de inspecciones periódicas y unificando criterios de actuación entre los organismos de control.",
+    "beneficiarios": "ASOCIACIÓN DE ORGANISMO DE CONTROL Y AFINES DEL PRINCIPADO DE ASTURIAS.",
+    "dotacion_economica": {
+      "2024": "15.000 €",
+      "2025": "15.000 €",
+      "2026": "15.000 €",
+      "2027": "15.000 €"
+    },
+    "requisitos_resumen": "Presentar solicitud de pago anticipado y una propuesta anual de actividades relativas a la seguridad industrial.",
+    "_extracted_codigo_unico": "CDN03.723B"
+  },
+  {
+    "codigo_unico": "CDN01.731A",
+    "nombre": "Subvención nominativa a ENERNALÓN. Fundación Agencia Local de Energía del Nalón",
+    "objetivo_resumido": "Financiar el gasto corriente (funcionamiento) de la Fundación Agencia Local de Energía del Nalón.",
+    "beneficiarios": "ENERNALON; NIF: G33668476",
+    "dotacion_economica": {
+      "2024": "30.000 €",
+      "2025": "30.000 €",
+      "2026": "30.000 €",
+      "2027": "30.000 €"
+    },
+    "requisitos_resumen": "El que se establezca en la resolución de concesión.",
+    "_extracted_codigo_unico": "CDN01.731A"
+  },
+  {
+    "codigo_unico": "CDN02.731A",
+    "nombre": "Subvención nominativa a ASOCAS. Premios Diversificación",
+    "objetivo_resumido": "Promover y difundir buenas prácticas de transición y diversificación energética en el sector empresarial, premiando de forma simbólica los mejores proyectos.",
+    "beneficiarios": "ASOCAS; NIF: G74042789",
+    "dotacion_economica": {
+      "2024": "4.000 €",
+      "2025": "4.000 €",
+      "2026": "4.000 €",
+      "2027": "4.000 €"
+    },
+    "requisitos_resumen": "El que se establezca en la resolución de concesión.",
+    "_extracted_codigo_unico": "CDN02.731A"
+  },
+  {
+    "codigo_unico": "CDN03.731A",
+    "nombre": "Subvención nominativa a Asociación de instaladores asturianos (ASINAS) para la renovación de calderas y calentadores de agua a gas",
+    "objetivo_resumido": "Gestionar, a través de ASINAS, las subvenciones del Principado para la renovación de calderas y calentadores de gas, promoviendo la seguridad, la eficiencia energética y la reducción de emisiones.",
+    "beneficiarios": "ASINAS.",
+    "dotacion_economica": {
+      "2024": "100.000 €",
+      "2025": "150.000 €",
+      "2026": "150.000 €",
+      "2027": "150.000 €"
+    },
+    "requisitos_resumen": "Presentar solicitud de pago anticipado y justificar la realización de las actuaciones.",
+    "_extracted_codigo_unico": "CDN03.731A"
+  },
+  {
+    "codigo_unico": "CDN04.731A",
+    "nombre": "Subvención nominativa a Asociación de empresarios de fontanería, calefacción, saneamiento y afines (AFONCASA) para la renovación de calderas y calentadores de agua a gas",
+    "objetivo_resumido": "Gestionar, a través de AFONCASA, las subvenciones del Principado para la renovación de calderas y calentadores de gas, promoviendo la seguridad, la eficiencia energética y la reducción de emisiones.",
+    "beneficiarios": "AFONCASA.",
+    "dotacion_economica": {
+      "2024": "100.000 €",
+      "2025": "150.000 €",
+      "2026": "150.000 €",
+      "2027": "150.000 €"
+    },
+    "requisitos_resumen": "Presentar solicitud de pago anticipado y justificar la realización de las actuaciones.",
+    "_extracted_codigo_unico": "CDN04.731A"
+  },
+  {
+    "codigo_unico": "CDN05.731A",
+    "nombre": "Subvención nominativa a Asociación Empresarial de Empresarios de Instalaciones Eléctricas y Telecomunicaciones de Asturias (INELTAS) para la renovación de instalaciones de baja tensión en edificios de viviendas",
+    "objetivo_resumido": "Gestionar, a través de INELTAS, las subvenciones del Principado para la renovación de instalaciones eléctricas de baja tensión en edificios antiguos, para aumentar la seguridad y permitir una mayor electrificación y descarbonización.",
+    "beneficiarios": "INELTAS.",
+    "dotacion_economica": {
+      "2025": "125.000 €",
+      "2026": "125.000 €",
+      "2027": "125.000 €"
+    },
+    "requisitos_resumen": "Presentar solicitud de pago anticipado y justificar la realización de las actuaciones.",
+    "_extracted_codigo_unico": "CDN05.731A"
+  },
+  {
+    "codigo_unico": "CDN01.741G",
+    "nombre": "Subvención nominativa de los gastos de funcionamiento de la Fundación Barredo. Centro Tecnológico de Experimentación",
+    "objetivo_resumido": "Financiar los gastos de funcionamiento de la Fundación Barredo, en el marco de sus fines estatutarios.",
+    "beneficiarios": "Fundación Barredo.",
+    "dotacion_economica": {
+      "2024": "150.000 €",
+      "2025": "175.000 €",
+      "2026": "175.000 €",
+      "2027": "175.000 €"
+    },
+    "requisitos_resumen": "Comunicación y adjudicación, previa solicitud y verificación de requisitos exigibles.",
+    "_extracted_codigo_unico": "CDN01.741G"
+  },
+  {
+    "codigo_unico": "CDN02.741G",
+    "nombre": "Subvención nominativa de los gastos de inversión de la Fundación Barredo. Centro Tecnológico de Experimentación",
+    "objetivo_resumido": "Financiar los gastos de inversión de la Fundación Barredo, en el marco de sus fines estatutarios.",
+    "beneficiarios": "Fundación Barredo.",
+    "dotacion_economica": {
+      "2024": "400.000 €",
+      "2025": "150.000 €",
+      "2026": "150.000 €",
+      "2027": "150.000 €"
+    },
+    "requisitos_resumen": "Comunicación y adjudicación, previa solicitud y verificación de requisitos exigibles.",
+    "_extracted_codigo_unico": "CDN02.741G"
+  },
+  {
+    "codigo_unico": "CDN03.741G",
+    "nombre": "Subvención nominativa a la Asociación de Salvamento en Minas",
+    "objetivo_resumido": "Ayudar en la adquisición de materiales y equipos de seguridad (equipos de respiración, cámaras térmicas, detectores de gases, etc.) necesarios para el desempeño de las funciones de las estaciones de salvamento en las minas.",
+    "beneficiarios": "Asociación de Salvamento en las Minas.",
+    "dotacion_economica": {
+      "2024": "50.000 €",
+      "2025": "50.000 €",
+      "2026": "50.000 €",
+      "2027": "50.000 €"
+    },
+    "requisitos_resumen": "Comunicación y adjudicación, previa solicitud y verificación de requisitos exigibles.",
+    "_extracted_codigo_unico": "CDN03.741G"
+  },
+  {
+    "codigo_unico": "CDN01.322K",
+    "nombre": "Subvención nominativa a FADE para el funcionamiento de los Delegados Territoriales de prevención de riesgos laborales",
+    "objetivo_resumido": "Asesorar y apoyar a pymes y micropymes en el cumplimiento de la legislación preventiva a través de los equipos de delegados territoriales de FADE.",
+    "beneficiarios": "FADE.",
+    "dotacion_economica": {
+      "2024": "178.000 €",
+      "2025": "178.000 €",
+      "2026": "178.000 €",
+      "2027": "178.000 €"
+    },
+    "requisitos_resumen": "Resolución de concesión al inicio del ejercicio. Se abona con anterioridad a la justificación.",
+    "_extracted_codigo_unico": "CDN01.322K"
+  },
+  {
+    "codigo_unico": "CDN02.322K",
+    "nombre": "Subvención nominativa a UGT para el funcionamiento de los Delegados Territoriales de prevención de riesgos laborales",
+    "objetivo_resumido": "Asesorar y apoyar a pymes y micropymes en el cumplimiento de la legislación preventiva a través de los equipos de delegados territoriales de UGT.",
+    "beneficiarios": "UGT.",
+    "dotacion_economica": {
+      "2024": "97.000 €",
+      "2025": "97.000 €",
+      "2026": "97.000 €",
+      "2027": "97.000 €"
+    },
+    "requisitos_resumen": "Resolución de concesión al inicio del ejercicio. Se abona con anterioridad a la justificación.",
+    "_extracted_codigo_unico": "CDN02.322K"
+  },
+  {
+    "codigo_unico": "CDN03.322K",
+    "nombre": "Subvención nominativa a CCOO para el funcionamiento de los Delegados Territoriales de prevención de riesgos laborales",
+    "objetivo_resumido": "Asesorar y apoyar a pymes y micropymes en el cumplimiento de la legislación preventiva a través de los equipos de delegados territoriales de CCOO.",
+    "beneficiarios": "CCOO.",
+    "dotacion_economica": {
+      "2024": "97.000 €",
+      "2025": "97.000 €",
+      "2026": "97.000 €",
+      "2027": "97.000 €"
+    },
+    "requisitos_resumen": "Resolución de concesión al inicio del ejercicio. Se abona con anterioridad a la justificación.",
+    "_extracted_codigo_unico": "CDN03.322K"
+  },
+  {
+    "codigo_unico": "CDN04.322K",
+    "nombre": "Subvención nominativa al Colegio Oficial de Químicos de Asturias y León para actuaciones en materia de prevención",
+    "objetivo_resumido": "Desarrollar la información, investigación y formación en materia preventiva laboral, con el objetivo de realizar un Mapa de Riesgos Químicos en el ámbito del Principado de Asturias.",
+    "beneficiarios": "Colegio Oficial de Químicos de Asturias y León.",
+    "dotacion_economica": {
+      "2024": "30.000 €",
+      "2025": "30.000 €",
+      "2026": "30.000 €",
+      "2027": "30.000 €"
+    },
+    "requisitos_resumen": "Resolución de concesión en el primer trimestre. Se abona con anterioridad a la justificación.",
+    "_extracted_codigo_unico": "CDN04.322K"
+  },
+  {
+    "codigo_unico": "CDN05.322K",
+    "nombre": "Subvención nominativa a FADE para actividades de formación en materia de prevención de riesgos laborales",
+    "objetivo_resumido": "Promover la integración preventiva en las empresas a través de planes de formación específica para trabajadores, mandos, delegados y empresarios.",
+    "beneficiarios": "FADE.",
+    "dotacion_economica": {
+      "2024": "146.000 €",
+      "2025": "146.000 €",
+      "2026": "157.680 €",
+      "2027": "157.680 €"
+    },
+    "requisitos_resumen": "Resolución de concesión tras la presentación del proyecto. Se abona con anterioridad a la justificación.",
+    "_extracted_codigo_unico": "CDN05.322K"
+  },
+  {
+    "codigo_unico": "CDN06.322K",
+    "nombre": "Subvención nominativa a UGT para actividades de formación en materia de prevención de riesgos laborales",
+    "objetivo_resumido": "Promover la integración preventiva en las empresas a través de planes de formación específica para trabajadores, mandos, delegados y empresarios.",
+    "beneficiarios": "UGT.",
+    "dotacion_economica": {
+      "2025": "109.500 €",
+      "2026": "118.260 €",
+      "2027": "118.260 €"
+    },
+    "requisitos_resumen": "Resolución de concesión tras la presentación del proyecto. Se abona con anterioridad a la justificación.",
+    "_extracted_codigo_unico": "CDN06.322K"
+  },
+  {
+    "codigo_unico": "CDN07.322K",
+    "nombre": "Subvención nominativa a CCOO para actividades de formación en materia de prevención de riesgos laborales",
+    "objetivo_resumido": "Promover la integración preventiva en las empresas a través de planes de formación específica para trabajadores, mandos, delegados y empresarios.",
+    "beneficiarios": "CCOO.",
+    "dotacion_economica": {
+      "2025": "109.500 €",
+      "2026": "118.260 €",
+      "2027": "118.260 €"
+    },
+    "requisitos_resumen": "Resolución de concesión tras la presentación del proyecto. Se abona con anterioridad a la justificación.",
+    "_extracted_codigo_unico": "CDN07.322K"
+  },
+  {
+    "codigo_unico": "CDN01.723D",
+    "nombre": "Subvención nominativa en materia 'Foro Empleo' a la Universidad de Oviedo",
+    "objetivo_resumido": "Mejorar la empleabilidad de las personas universitarias mediante orientación y asesoramiento para facilitar la transición del mundo educativo al mercado laboral.",
+    "beneficiarios": "Universidad de Oviedo.",
+    "dotacion_economica": {
+      "2025": "85.000 €"
+    },
+    "requisitos_resumen": "La subvención tiene un plazo de ejecución hasta el 31 de diciembre de 2025.",
+    "_extracted_codigo_unico": "CDN01.723D"
+  }
+]
