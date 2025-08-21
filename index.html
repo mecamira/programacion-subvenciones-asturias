@@ -65,4 +65,936 @@
         h1 {
             text-align: center;
             font-size: 2.5rem;
-            font
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+            font-size: 1.1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Estadísticas con animación */
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+            padding: 0 20px;
+        }
+
+        .stat-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-color), var(--secondary-color));
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Controles de búsqueda y filtrado */
+        .controls {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 2rem;
+            margin: 2rem 0;
+            border: 1px solid var(--border-color);
+        }
+
+        .search-container {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3rem;
+            border-radius: 50px;
+            border: 2px solid var(--border-color);
+            background: var(--dark-bg);
+            color: var(--text-light);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 20px rgba(255, 201, 71, 0.2);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-dim);
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .filter-btn {
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            border: 2px solid var(--border-color);
+            background: transparent;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+            white-space: nowrap;
+        }
+
+        .filter-btn:hover {
+            background: var(--primary-color);
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 68, 148, 0.3);
+        }
+
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--primary-color), #0066CC);
+            border-color: transparent;
+            box-shadow: 0 5px 20px rgba(0, 68, 148, 0.4);
+        }
+
+        /* Selector de años */
+        .year-selector {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .year-btn {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            background: transparent;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .year-btn.active {
+            background: var(--accent-color);
+            color: var(--dark-bg);
+            border-color: var(--accent-color);
+        }
+
+        /* Vista de programas y líneas */
+        .content-container {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        @media (max-width: 968px) {
+            .content-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .programs-list {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 1.5rem;
+            max-height: 80vh;
+            overflow-y: auto;
+            border: 1px solid var(--border-color);
+        }
+
+        .programs-list::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .programs-list::-webkit-scrollbar-track {
+            background: var(--dark-bg);
+            border-radius: 10px;
+        }
+
+        .programs-list::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 10px;
+        }
+
+        .program-item {
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 12px;
+            background: var(--dark-bg);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+        }
+
+        .program-item:hover {
+            background: rgba(0, 68, 148, 0.1);
+            border-color: var(--primary-color);
+            transform: translateX(5px);
+        }
+
+        .program-item.active {
+            background: linear-gradient(135deg, rgba(0, 68, 148, 0.2), rgba(0, 102, 204, 0.2));
+            border-color: var(--accent-color);
+        }
+
+        .program-code {
+            font-weight: bold;
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .program-name {
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .program-lines-count {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            background: var(--success);
+            color: var(--dark-bg);
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Detalle del programa y líneas */
+        .detail-view {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            min-height: 80vh;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: var(--text-dim);
+        }
+
+        .welcome-message h2 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .program-detail {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .program-detail h2 {
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.8rem;
+        }
+
+        .program-detail h3 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .program-description {
+            background: var(--dark-bg);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 1rem 0;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .lines-container {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .line-card {
+            background: linear-gradient(135deg, var(--dark-bg), rgba(26, 35, 53, 0.8));
+            border-radius: 15px;
+            padding: 1.5rem;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .line-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-color), var(--secondary-color));
+            transform: scaleY(0);
+            transition: transform 0.3s ease;
+            transform-origin: top;
+        }
+
+        .line-card:hover::before {
+            transform: scaleY(1);
+        }
+
+        .line-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border-color: var(--accent-color);
+        }
+
+        .line-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+        }
+
+        .line-code {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .line-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .line-objective {
+            color: var(--text-dim);
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .line-info {
+            display: grid;
+            gap: 0.8rem;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: start;
+            gap: 0.5rem;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: var(--accent-color);
+            min-width: 120px;
+        }
+
+        .budget-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .budget-item {
+            background: var(--dark-bg);
+            padding: 0.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .budget-year {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            margin-bottom: 0.2rem;
+        }
+
+        .budget-amount {
+            font-weight: bold;
+            color: var(--success);
+        }
+
+        /* Loading spinner */
+        .loading {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .spinner {
+            border: 4px solid var(--border-color);
+            border-top: 4px solid var(--accent-color);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem; }
+            .stat-number { font-size: 2rem; }
+            .content-container { grid-template-columns: 1fr; }
+            .programs-list { max-height: 50vh; }
+        }
+
+        /* Export button */
+        .export-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
+            color: var(--dark-bg);
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(255, 201, 71, 0.4);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .export-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(255, 201, 71, 0.6);
+        }
+
+        /* Empty state */
+        .empty-state {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-dim);
+        }
+
+        .empty-state svg {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 1rem;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏛️ Explorador de Subvenciones</h1>
+            <p class="subtitle">Plan de Subvenciones del Principado de Asturias 2024-2027</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number" id="totalPrograms">0</div>
+                <div class="stat-label">Programas</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="totalLines">0</div>
+                <div class="stat-label">Líneas de Subvención</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="activePrograms">0</div>
+                <div class="stat-label">Programas con Líneas</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="totalBudget">0€</div>
+                <div class="stat-label">Presupuesto Total</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="search-container">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="searchInput" placeholder="Buscar por nombre, código, beneficiarios, objetivos...">
+                </div>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="with-lines">Con líneas de subvención</button>
+                <button class="filter-btn" data-filter="empleo">Empleo y Formación</button>
+                <button class="filter-btn" data-filter="innovacion">Innovación y Tecnología</button>
+                <button class="filter-btn" data-filter="empresas">Empresas y Comercio</button>
+                <button class="filter-btn" data-filter="universidad">Universidad e Investigación</button>
+            </div>
+
+            <div class="year-selector">
+                <span style="margin-right: 1rem;">Filtrar por año:</span>
+                <button class="year-btn active" data-year="all">Todos</button>
+                <button class="year-btn" data-year="2024">2024</button>
+                <button class="year-btn" data-year="2025">2025</button>
+                <button class="year-btn" data-year="2026">2026</button>
+                <button class="year-btn" data-year="2027">2027</button>
+            </div>
+        </div>
+
+        <div class="content-container">
+            <div class="programs-list" id="programsList">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Cargando programas...</p>
+                </div>
+            </div>
+            
+            <div class="detail-view" id="detailView">
+                <div class="welcome-message">
+                    <h2>Bienvenido al Explorador de Subvenciones</h2>
+                    <p>Selecciona un programa de la lista para ver sus detalles y líneas de subvención disponibles.</p>
+                    <p style="margin-top: 1rem;">Utiliza los filtros y la búsqueda para encontrar las oportunidades de financiación más relevantes para tu organización.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="export-btn" onclick="exportFilteredData()">📥 Exportar Datos</button>
+
+    <script>
+        let programsData = [];
+        let filteredPrograms = [];
+        let selectedProgram = null;
+        let currentFilter = 'all';
+        let currentYear = 'all';
+        let searchTerm = '';
+
+        // Cargar datos del JSON
+        async function loadData() {
+            try {
+                const response = await fetch('programas_subvenciones.json');
+                const responseText = await response.text();
+                programsData = JSON.parse(responseText);
+                
+                // Limpiar los datos de las citas [cite: XX]
+                programsData = cleanCitations(programsData);
+                
+                calculateStats();
+                applyFilters();
+                setupEventListeners();
+            } catch (error) {
+                console.error('Error cargando datos:', error);
+                document.getElementById('programsList').innerHTML = '<div class="empty-state">Error al cargar los datos. Por favor, verifica que el archivo JSON esté disponible.</div>';
+            }
+        }
+
+        // Limpiar citas de los datos
+        function cleanCitations(data) {
+            const cleanText = (text) => {
+                if (typeof text === 'string') {
+                    return text.replace(/\[cite[^]]*\]/g, '').trim();
+                }
+                return text;
+            };
+
+            const cleanObject = (obj) => {
+                if (Array.isArray(obj)) {
+                    return obj.map(cleanObject);
+                } else if (obj && typeof obj === 'object') {
+                    const cleaned = {};
+                    for (let key in obj) {
+                        cleaned[key] = cleanObject(obj[key]);
+                    }
+                    return cleaned;
+                }
+                return cleanText(obj);
+            };
+
+            return cleanObject(data);
+        }
+
+        // Calcular estadísticas
+        function calculateStats() {
+            const totalPrograms = programsData.length;
+            const totalLines = programsData.reduce((sum, p) => sum + (p.lineas_subvencion ? p.lineas_subvencion.length : 0), 0);
+            const activePrograms = programsData.filter(p => p.lineas_subvencion && p.lineas_subvencion.length > 0).length;
+            
+            // Calcular presupuesto total aproximado (simplificado)
+            let totalBudget = 0;
+            programsData.forEach(program => {
+                if (program.lineas_subvencion) {
+                    program.lineas_subvencion.forEach(line => {
+                        if (line.dotacion_economica) {
+                            // Sumar presupuesto de 2025 como referencia
+                            if (line.dotacion_economica['2025']) {
+                                const amount = parseFloat(line.dotacion_economica['2025'].replace(/[^0-9,]/g, '').replace(',', '.'));
+                                if (!isNaN(amount)) totalBudget += amount;
+                            }
+                        }
+                    });
+                }
+            });
+
+            document.getElementById('totalPrograms').textContent = totalPrograms;
+            document.getElementById('totalLines').textContent = totalLines;
+            document.getElementById('activePrograms').textContent = activePrograms;
+            document.getElementById('totalBudget').textContent = formatCurrency(totalBudget);
+        }
+
+        // Formatear moneda
+        function formatCurrency(amount) {
+            if (amount >= 1000000) {
+                return (amount / 1000000).toFixed(1) + 'M€';
+            } else if (amount >= 1000) {
+                return (amount / 1000).toFixed(0) + 'K€';
+            }
+            return amount.toFixed(0) + '€';
+        }
+
+        // Configurar event listeners
+        function setupEventListeners() {
+            // Búsqueda
+            document.getElementById('searchInput').addEventListener('input', (e) => {
+                searchTerm = e.target.value.toLowerCase();
+                applyFilters();
+            });
+
+            // Filtros de categoría
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    e.target.classList.add('active');
+                    currentFilter = e.target.dataset.filter;
+                    applyFilters();
+                });
+            });
+
+            // Filtros de año
+            document.querySelectorAll('.year-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    document.querySelectorAll('.year-btn').forEach(b => b.classList.remove('active'));
+                    e.target.classList.add('active');
+                    currentYear = e.target.dataset.year;
+                    applyFilters();
+                });
+            });
+        }
+
+        // Aplicar filtros
+        function applyFilters() {
+            filteredPrograms = programsData.filter(program => {
+                // Filtro de búsqueda
+                if (searchTerm) {
+                    const searchableText = [
+                        program.programa_codigo,
+                        program.programa_nombre,
+                        program.resumen?.descripcion || '',
+                        ...(program.resumen?.objetivos || []),
+                        ...program.lineas_subvencion.map(l => l.nombre || ''),
+                        ...program.lineas_subvencion.map(l => l.beneficiarios || ''),
+                        ...program.lineas_subvencion.map(l => l.objetivo_resumido || '')
+                    ].join(' ').toLowerCase();
+                    
+                    if (!searchableText.includes(searchTerm)) {
+                        return false;
+                    }
+                }
+
+                // Filtro de categoría
+                if (currentFilter === 'with-lines') {
+                    if (!program.lineas_subvencion || program.lineas_subvencion.length === 0) {
+                        return false;
+                    }
+                } else if (currentFilter === 'empleo') {
+                    if (!program.programa_codigo.startsWith('322') && !program.programa_codigo.startsWith('422')) {
+                        return false;
+                    }
+                } else if (currentFilter === 'innovacion') {
+                    if (!program.programa_codigo.startsWith('541') && !program.programa_codigo.startsWith('521')) {
+                        return false;
+                    }
+                } else if (currentFilter === 'empresas') {
+                    if (!program.programa_codigo.startsWith('722') && !program.programa_codigo.startsWith('622')) {
+                        return false;
+                    }
+                } else if (currentFilter === 'universidad') {
+                    if (!program.programa_codigo.startsWith('422')) {
+                        return false;
+                    }
+                }
+
+                // Filtro de año
+                if (currentYear !== 'all' && program.lineas_subvencion) {
+                    const hasYearBudget = program.lineas_subvencion.some(line => {
+                        return line.dotacion_economica && line.dotacion_economica[currentYear];
+                    });
+                    if (!hasYearBudget && program.lineas_subvencion.length > 0) {
+                        return false;
+                    }
+                }
+
+                return true;
+            });
+
+            renderProgramsList();
+        }
+
+        // Renderizar lista de programas
+        function renderProgramsList() {
+            const container = document.getElementById('programsList');
+            
+            if (filteredPrograms.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <p>No se encontraron programas con los filtros seleccionados.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filteredPrograms.map(program => `
+                <div class="program-item" onclick="selectProgram('${program.programa_codigo}')">
+                    <div class="program-code">${program.programa_codigo}</div>
+                    <div class="program-name">${program.programa_nombre}</div>
+                    ${program.lineas_subvencion && program.lineas_subvencion.length > 0 ? 
+                        `<span class="program-lines-count">${program.lineas_subvencion.length} líneas</span>` : 
+                        '<span style="color: var(--text-dim); font-size: 0.8rem;">Sin líneas activas</span>'}
+                </div>
+            `).join('');
+        }
+
+        // Seleccionar programa
+        function selectProgram(codigo) {
+            selectedProgram = programsData.find(p => p.programa_codigo === codigo);
+            
+            // Marcar como activo
+            document.querySelectorAll('.program-item').forEach(item => {
+                item.classList.remove('active');
+                if (item.querySelector('.program-code').textContent === codigo) {
+                    item.classList.add('active');
+                }
+            });
+
+            renderProgramDetail();
+        }
+
+        // Renderizar detalle del programa
+        function renderProgramDetail() {
+            const container = document.getElementById('detailView');
+            
+            if (!selectedProgram) {
+                container.innerHTML = `
+                    <div class="welcome-message">
+                        <h2>Selecciona un programa</h2>
+                        <p>Elige un programa de la lista para ver sus detalles.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            let html = `
+                <div class="program-detail">
+                    <h2>${selectedProgram.programa_codigo}</h2>
+                    <h3>${selectedProgram.programa_nombre}</h3>
+                    
+                    ${selectedProgram.resumen?.descripcion ? `
+                        <div class="program-description">
+                            <p>${selectedProgram.resumen.descripcion}</p>
+                        </div>
+                    ` : ''}
+                    
+                    ${selectedProgram.resumen?.objetivos && selectedProgram.resumen.objetivos.length > 0 ? `
+                        <div style="margin-top: 1rem;">
+                            <h4 style="color: var(--accent-color); margin-bottom: 0.5rem;">Objetivos:</h4>
+                            <ul style="padding-left: 1.5rem; color: var(--text-dim);">
+                                ${selectedProgram.resumen.objetivos.map(obj => `<li>${obj}</li>`).join('')}
+                            </ul>
+                        </div>
+                    ` : ''}
+                </div>
+            `;
+
+            if (selectedProgram.lineas_subvencion && selectedProgram.lineas_subvencion.length > 0) {
+                html += `
+                    <h3 style="margin-bottom: 1rem; color: var(--text-light);">
+                        Líneas de Subvención (${selectedProgram.lineas_subvencion.length})
+                    </h3>
+                    <div class="lines-container">
+                `;
+
+                selectedProgram.lineas_subvencion.forEach(line => {
+                    html += renderLineCard(line);
+                });
+
+                html += '</div>';
+            } else {
+                html += `
+                    <div class="empty-state">
+                        <p>Este programa no tiene líneas de subvención activas.</p>
+                    </div>
+                `;
+            }
+
+            container.innerHTML = html;
+        }
+
+        // Renderizar tarjeta de línea
+        function renderLineCard(line) {
+            let budgetHtml = '';
+            if (line.dotacion_economica) {
+                budgetHtml = '<div class="budget-grid">';
+                for (let year in line.dotacion_economica) {
+                    if (line.dotacion_economica[year]) {
+                        budgetHtml += `
+                            <div class="budget-item">
+                                <div class="budget-year">${year}</div>
+                                <div class="budget-amount">${line.dotacion_economica[year]}</div>
+                            </div>
+                        `;
+                    }
+                }
+                budgetHtml += '</div>';
+            }
+
+            return `
+                <div class="line-card">
+                    <div class="line-header">
+                        <div style="flex: 1;">
+                            <span class="line-code">${line.codigo_unico || line._extracted_codigo_unico || 'N/A'}</span>
+                        </div>
+                    </div>
+                    <h4 class="line-name">${line.nombre || 'Sin nombre'}</h4>
+                    
+                    ${line.objetivo_resumido ? `
+                        <p class="line-objective">${line.objetivo_resumido}</p>
+                    ` : ''}
+                    
+                    <div class="line-info">
+                        ${line.beneficiarios ? `
+                            <div class="info-row">
+                                <span class="info-label">Beneficiarios:</span>
+                                <span>${line.beneficiarios}</span>
+                            </div>
+                        ` : ''}
+                        
+                        ${line.requisitos_resumen ? `
+                            <div class="info-row">
+                                <span class="info-label">Requisitos:</span>
+                                <span>${line.requisitos_resumen}</span>
+                            </div>
+                        ` : ''}
+                        
+                        ${budgetHtml ? `
+                            <div class="info-row">
+                                <span class="info-label">Dotación:</span>
+                                <div style="flex: 1;">${budgetHtml}</div>
+                            </div>
+                        ` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Exportar datos filtrados
+        function exportFilteredData() {
+            const dataToExport = filteredPrograms.map(program => {
+                const lines = program.lineas_subvencion || [];
+                return {
+                    codigo: program.programa_codigo,
+                    nombre: program.programa_nombre,
+                    descripcion: program.resumen?.descripcion || '',
+                    num_lineas: lines.length,
+                    lineas: lines.map(line => ({
+                        codigo: line.codigo_unico || '',
+                        nombre: line.nombre || '',
+                        objetivo: line.objetivo_resumido || '',
+                        beneficiarios: line.beneficiarios || '',
+                        dotacion_2025: line.dotacion_economica?.['2025'] || ''
+                    }))
+                };
+            });
+
+            const jsonStr = JSON.stringify(dataToExport, null, 2);
+            const blob = new Blob([jsonStr], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `subvenciones_asturias_filtrado_${new Date().toISOString().split('T')[0]}.json`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // Inicializar la aplicación
+        loadData();
+    </script>
+</body>
+</html>="2024">2024</button>
+                <button class="year-btn" data-year="2025">2025</button>
+                <button class="year-btn" data-year="2026">2026</button>
+                <button class="year-btn" data-year
